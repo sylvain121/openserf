@@ -74,11 +74,21 @@ A self-contained web build is provided via the `Dockerfile`: it builds the
 Open HD Emscripten client together with the dedicated signaling/lobby server
 (no game simulation runs on the server) and serves the client with nginx.
 
-Build and run:
+The image is built by GitHub Actions and published to Docker Hub as
+`sylvain121/openserf`.
+
+Pull and run:
 
 ```bash
-docker build -t freeserf-web .
-docker run -d --name freeserf -p 8095:8095 -p 4000:4000 freeserf-web
+docker pull sylvain121/openserf:latest
+docker run -d --name openserf -p 8095:8095 -p 4000:4000 sylvain121/openserf:latest
+```
+
+Or build locally:
+
+```bash
+docker build -t openserf-web .
+docker run -d --name openserf -p 8095:8095 -p 4000:4000 openserf-web
 ```
 
 Then open `http://<host>:8095/FreeSerfHD.html`. The lobby Server field defaults
