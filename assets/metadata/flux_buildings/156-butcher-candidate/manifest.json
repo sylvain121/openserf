@@ -1,0 +1,126 @@
+{
+  "status": "unvalidated prototype; not integrated",
+  "source": "flux_buildings/156-butcher-source.png",
+  "source_sha256": "61f28fc678881ffef3b689424445aa9008d7502ea400cdb7f4dea891f8efb905",
+  "generation_record": "flux_buildings/156-butcher-generation.json",
+  "method": "manual 4x-antialiased polygon and magenta key; aspect-preserving bottom-centered Lanczos fit",
+  "polygon": [
+    [
+      270,
+      165
+    ],
+    [
+      742,
+      165
+    ],
+    [
+      742,
+      355
+    ],
+    [
+      726,
+      370
+    ],
+    [
+      726,
+      454
+    ],
+    [
+      712,
+      461
+    ],
+    [
+      704,
+      485
+    ],
+    [
+      704,
+      512
+    ],
+    [
+      703,
+      535
+    ],
+    [
+      704,
+      561
+    ],
+    [
+      704,
+      626
+    ],
+    [
+      590,
+      678
+    ],
+    [
+      565,
+      680
+    ],
+    [
+      485,
+      725
+    ],
+    [
+      434,
+      700
+    ],
+    [
+      429,
+      695
+    ],
+    [
+      351,
+      653
+    ],
+    [
+      302,
+      633
+    ],
+    [
+      302,
+      522
+    ],
+    [
+      278,
+      500
+    ],
+    [
+      285,
+      360
+    ],
+    [
+      270,
+      358
+    ]
+  ],
+  "magenta_key": "r>100 and r>1.35*g and b>1.20*g",
+  "cutout_bounds": [
+    274,
+    172,
+    735,
+    728
+  ],
+  "cutout_canvas": [
+    1024,
+    1024
+  ],
+  "fitted_hd_canvas": [
+    1024,
+    400
+  ],
+  "fitted_hd_content_size": [
+    332,
+    400
+  ],
+  "native_size": [
+    64,
+    25
+  ],
+  "map_object_index": 156,
+  "offset_x": -32,
+  "offset_y": -21,
+  "delta_x": 1,
+  "delta_y": 0,
+  "caveats": "manual boundary and obscuring furniture may leave artifacts; native content is narrower than the slot; doorway, anchor, size, construction overlays and shadow require in-game review"
+}

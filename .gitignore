@@ -1,0 +1,60 @@
+# Object files
+*.o
+
+# Libraries
+*.lib
+*.a
+
+# Shared objects (inc. Windows DLLs)
+*.dll
+*.so
+*.so.*
+*.dylib
+
+# Executables
+*.exe
+*.out
+*.app
+
+# Build trees
+build/
+build-server/
+build-wasm/
+build-wasm-hd/
+android/app/build/
+
+# Android dependencies (downloaded by android/download-sdl2.sh)
+SDL2-2.28.5/
+android/SDL2_mixer-*/
+
+# User-supplied game data (not redistributable)
+SETTLERS/
+archives/
+android/app/src/main/assets/data/*
+!android/app/src/main/assets/data/README.md
+
+# Local tooling configuration
+.opencode/
+opencode.json
+
+# mac specific
+*.xcworkspace
+xcuserdata
+.DS_Store
+*.dmg
+*.pbxproj
+
+# windows specific
+*.ncb
+*.suo
+*.obj
+*.pdb
+*.idb
+*.user
+*.log
+*.tlog
+*.sdf
+*.lastbuildstate
+*.unsuccessfulbuild
+*.VC.db
+*.VC.VC.opendb

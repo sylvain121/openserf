@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-09",
+  "request": {
+    "model": "flux1-schnell",
+    "prompt": "A seamless, uniform grass ground texture swatch for a hand-painted 2D strategy game, flat straight-down orthographic view. Entire image filled edge-to-edge with a continuous matte muted medium-green lawn, very subtle olive and yellow-green mottling and a few tiny soft grass flecks. Flat surface only, no objects, no rocks, no flowers, no pale patches, no rectangular marks, no tile or panel borders, no grid, no perspective, no shadows, no highlights that form shapes, no text. Quiet simple painted gouache texture designed to reduce cleanly to 32x20 pixels, original art.",
+    "width": 768,
+    "height": 480,
+    "steps": 4,
+    "guidance": 0.0,
+    "seed": 421117,
+    "num_images": 1
+  },
+  "response_model": "flux1-schnell",
+  "response_seed": 421117,
+  "source_file": "grass-002-regenerated.png",
+  "family": "grass",
+  "variant": 2,
+  "native_comparison": {
+    "pixel_exact": true,
+    "mean_absolute_error": 0.0
+  },
+  "status": "regenerated, not the preserved original source; native asset unchanged"
+}

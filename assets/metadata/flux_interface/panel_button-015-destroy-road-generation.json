@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-09",
+  "request": {
+    "model": "flux1-schnell",
+    "prompt": "Create one original square medieval strategy-game interface button. Depict a broken section of cobbled road. Show only one large, centered symbol on a plain muted warm brown wooden square background; a thin simple dark wooden frame is aligned to the image edges. Front view, clear simple shape, high contrast, restrained hand-painted 2D gouache, legible at 32 by 32 pixels. No text, numbers, extra icons, people or scene. Original design, do not use or imitate existing game artwork.",
+    "width": 1024,
+    "height": 1024,
+    "steps": 4,
+    "guidance": 0.0,
+    "seed": 960010,
+    "num_images": 1
+  },
+  "response_model": "flux1-schnell",
+  "response_seed": 960010,
+  "source_file": "panel_button-015-destroy-road-source.png",
+  "family": "panel_button",
+  "index": 15,
+  "status": "unreviewed interface concept; not integrated"
+}

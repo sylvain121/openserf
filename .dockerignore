@@ -1,0 +1,27 @@
+# Local build trees and generated artifacts
+build/
+build-server/
+build-wasm/
+build-wasm-hd/
+*.o
+*.a
+
+# Large archived assets not needed to build the web client/server
+archives/
+assets/
+
+# Android-only bundled sources and build output
+android/SDL2-2.28.5/
+android/SDL2_mixer-*/
+android/.gradle/
+android/app/build/
+android/app/src/main/assets/data/*
+!android/app/src/main/assets/data/README.md
+
+# Desktop SDL2 source tree (Emscripten uses its own SDL port)
+SDL2-2.28.5/
+
+# Tooling / editor state
+.opencode/
+opencode.json
+.gitignore

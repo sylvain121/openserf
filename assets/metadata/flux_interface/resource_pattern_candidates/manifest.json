@@ -1,0 +1,66 @@
+{
+  "status": "experimental repeating popup backgrounds; not validated or integrated",
+  "method": "center low-opacity Flux resource cutout on flat green 512x512 tile; Lanczos downsample",
+  "candidates": [
+    {
+      "index": 138,
+      "source": "flux_resources/000-fish-cutout-hd.png",
+      "hd_size": [
+        512,
+        512
+      ],
+      "native_size": [
+        16,
+        16
+      ]
+    },
+    {
+      "index": 145,
+      "source": "flux_resources/007-plank-cutout-hd.png",
+      "hd_size": [
+        512,
+        512
+      ],
+      "native_size": [
+        16,
+        16
+      ]
+    },
+    {
+      "index": 152,
+      "source": "flux_resources/014-gold-bar-cutout-hd.png",
+      "hd_size": [
+        512,
+        512
+      ],
+      "native_size": [
+        16,
+        16
+      ]
+    },
+    {
+      "index": 158,
+      "source": "flux_resources/020-axe-cutout-hd.png",
+      "hd_size": [
+        512,
+        512
+      ],
+      "native_size": [
+        16,
+        16
+      ]
+    },
+    {
+      "index": 162,
+      "source": "flux_resources/024-sword-cutout-hd.png",
+      "hd_size": [
+        512,
+        512
+      ],
+      "native_size": [
+        16,
+        16
+      ]
+    }
+  ]
+}

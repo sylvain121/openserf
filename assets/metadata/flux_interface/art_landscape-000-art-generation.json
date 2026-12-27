@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-09",
+  "request": {
+    "model": "flux1-schnell",
+    "prompt": "A wide panoramic hand-painted medieval countryside: distant rolling green hills, small fields, soft clouds and a quiet forest, seen from above. Gentle warm colors, subtle painterly texture, no people, no text, no letters, no border. This is a horizontal background image for an original strategy-game interface. Original artwork, no existing game artwork.",
+    "width": 1536,
+    "height": 480,
+    "steps": 4,
+    "guidance": 0.0,
+    "seed": 960012,
+    "num_images": 1
+  },
+  "response_model": "flux1-schnell",
+  "response_seed": 960012,
+  "source_file": "art_landscape-000-art-source.png",
+  "family": "art_landscape",
+  "index": 0,
+  "status": "unreviewed interface concept; not integrated"
+}

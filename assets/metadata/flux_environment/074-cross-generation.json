@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-09",
+  "request": {
+    "model": "flux1-schnell",
+    "prompt": "An original isolated environment sprite for a hand-painted medieval strategy game: one simple weathered wooden cross planted upright. Elevated three-quarter isometric view, clear silhouette, muted natural colors, warm upper-left light, restrained fine detail. Only the single object, centered, entirely visible against a flat uniform pure magenta #FF00FF background. No floor, ground, tile, plinth, platform, scenery, plants apart from the subject, extra objects, cast shadow, text or frame. Original design, do not use or imitate existing game artwork.",
+    "width": 1024,
+    "height": 1024,
+    "steps": 4,
+    "guidance": 0.0,
+    "seed": 940074,
+    "num_images": 1
+  },
+  "response_model": "flux1-schnell",
+  "response_seed": 940074,
+  "source_file": "074-cross-source.png",
+  "map_object_index": 74,
+  "status": "unreviewed HD source; not integrated"
+}

@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-10",
+  "request": {
+    "model": "flux1-schnell",
+    "prompt": "One single square medieval strategy game interface button, front view. A thin dark oak wooden border around a plain warm brown wooden inset. A large high contrast centered pictogram: a short grey cobblestone road with a thick bright RED X superimposed across the road, universally meaning remove or destroy road. Show the complete red X in front of the complete cobblestone road. Simple geometric shapes, no fine detail, clear at 32 by 32 pixels. Restrained hand-painted gouache, warm earthy palette. No other objects, no people, no landscape, no text, no numbers and no letters. Original artwork, do not use or imitate existing game artwork.",
+    "width": 768,
+    "height": 768,
+    "steps": 4,
+    "guidance": 0.0,
+    "seed": 122015,
+    "num_images": 1
+  },
+  "response_model": "flux1-schnell",
+  "response_seed": 122015,
+  "source_file": "015-destroy-road-source.png",
+  "source_sha256": "d0aa079dc8406b765ac5fbb605f7ea8fa4da25027e9e92a79ff26c00e5657652",
+  "potential_family": "panel_button",
+  "potential_index": 15,
+  "status": "unreviewed concept; not integrated"
+}

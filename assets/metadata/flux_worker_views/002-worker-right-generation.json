@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-09",
+  "request": {
+    "model": "flux1-schnell",
+    "prompt": "Exactly one full-body human medieval worker game sprite, facing right in profile. Adult villager, short straight brown hair, friendly round face, moss green long-sleeved tunic, dark brown belt, beige trousers and brown boots; no hat or tools. Neutral standing pose, both hands and both feet visible, entire person in frame. Hand-painted original 2D storybook strategy-game illustration, restrained details, clear silhouette, consistent elevated three-quarter camera and warm upper-left lighting. Flat uniform pure magenta #FF00FF background. No floor, pedestal, shadow, scenery, other person, grid, text or border. Original design, do not use or imitate existing game artwork.",
+    "width": 1024,
+    "height": 1024,
+    "steps": 4,
+    "guidance": 0.0,
+    "seed": 995000,
+    "num_images": 1
+  },
+  "response_model": "flux1-schnell",
+  "response_seed": 995000,
+  "source_file": "002-worker-right-source.png",
+  "direction": "right",
+  "status": "unreviewed view concept; not an animation or game sprite"
+}

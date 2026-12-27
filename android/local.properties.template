@@ -1,0 +1,18 @@
+# local.properties
+# Template for local Android SDK/NDK configuration
+# Copy this to local.properties and customize for your environment
+
+# Path to Android SDK
+# Default: ~/Android/Sdk (on Linux/macOS), %ANDROID_SDK% (Windows)
+sdk.dir=/path/to/Android/Sdk
+
+# Path to Android NDK
+# Default: $sdk.dir/ndk/<latest-version>
+# ndk.dir=/path/to/Android/ndk/25.2.9519653
+
+# CMake version (usually auto-detected)
+# cmake.version=3.22.1
+
+# Optional: Pre-built SDL2 libraries path
+# If set, will use pre-built SDL2 instead of downloading
+# sdl2.dir=/path/to/SDL2-android

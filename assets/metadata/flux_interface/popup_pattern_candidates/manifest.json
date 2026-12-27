@@ -1,0 +1,149 @@
+{
+  "status": "experimental; not validated or integrated",
+  "method": "Flux 000 terrain source, seam blend, flat tint, original procedural motifs",
+  "candidates": [
+    {
+      "index": 129,
+      "name": "striped-green",
+      "source_family": "grass",
+      "hd_size": [
+        512,
+        512
+      ],
+      "native_size": [
+        16,
+        16
+      ]
+    },
+    {
+      "index": 131,
+      "name": "construction-dots",
+      "source_family": "grass",
+      "hd_size": [
+        512,
+        512
+      ],
+      "native_size": [
+        16,
+        16
+      ]
+    },
+    {
+      "index": 132,
+      "name": "overall-comparison",
+      "source_family": "grass",
+      "hd_size": [
+        512,
+        512
+      ],
+      "native_size": [
+        16,
+        16
+      ]
+    },
+    {
+      "index": 133,
+      "name": "rural-land",
+      "source_family": "grass",
+      "hd_size": [
+        512,
+        512
+      ],
+      "native_size": [
+        16,
+        16
+      ]
+    },
+    {
+      "index": 134,
+      "name": "buildings",
+      "source_family": "grass",
+      "hd_size": [
+        512,
+        512
+      ],
+      "native_size": [
+        16,
+        16
+      ]
+    },
+    {
+      "index": 135,
+      "name": "combat",
+      "source_family": "grass",
+      "hd_size": [
+        512,
+        512
+      ],
+      "native_size": [
+        16,
+        16
+      ]
+    },
+    {
+      "index": 310,
+      "name": "diagonal-green",
+      "source_family": "grass",
+      "hd_size": [
+        512,
+        512
+      ],
+      "native_size": [
+        16,
+        16
+      ]
+    },
+    {
+      "index": 311,
+      "name": "diagonal-brown-checkers",
+      "source_family": "desert",
+      "hd_size": [
+        512,
+        512
+      ],
+      "native_size": [
+        16,
+        16
+      ]
+    },
+    {
+      "index": 312,
+      "name": "plaid-green",
+      "source_family": "grass",
+      "hd_size": [
+        512,
+        512
+      ],
+      "native_size": [
+        16,
+        16
+      ]
+    },
+    {
+      "index": 313,
+      "name": "stars-green",
+      "source_family": "grass",
+      "hd_size": [
+        512,
+        512
+      ],
+      "native_size": [
+        16,
+        16
+      ]
+    },
+    {
+      "index": 314,
+      "name": "squares-green",
+      "source_family": "grass",
+      "hd_size": [
+        512,
+        512
+      ],
+      "native_size": [
+        16,
+        16
+      ]
+    }
+  ]
+}

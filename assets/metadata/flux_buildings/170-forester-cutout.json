@@ -1,0 +1,97 @@
+{
+  "source": "170-forester-source.png",
+  "method": "manual source-coordinate polygon and red/magenta threshold; Lanczos fit with bottom alignment",
+  "polygon": [
+    [
+      275,
+      419
+    ],
+    [
+      389,
+      323
+    ],
+    [
+      628,
+      206
+    ],
+    [
+      640,
+      211
+    ],
+    [
+      746,
+      415
+    ],
+    [
+      739,
+      429
+    ],
+    [
+      700,
+      405
+    ],
+    [
+      703,
+      573
+    ],
+    [
+      594,
+      630
+    ],
+    [
+      612,
+      644
+    ],
+    [
+      549,
+      670
+    ],
+    [
+      526,
+      661
+    ],
+    [
+      510,
+      670
+    ],
+    [
+      321,
+      574
+    ],
+    [
+      320,
+      467
+    ],
+    [
+      298,
+      456
+    ],
+    [
+      299,
+      427
+    ],
+    [
+      278,
+      429
+    ]
+  ],
+  "hd_canvas": [
+    1024,
+    1024
+  ],
+  "cutout_bounds": [
+    274,
+    206,
+    747,
+    673
+  ],
+  "native_size": [
+    32,
+    25
+  ],
+  "native_content_size": [
+    25,
+    25
+  ],
+  "status": "candidate pending visual and in-game review; building placement and overlays need validation"
+}

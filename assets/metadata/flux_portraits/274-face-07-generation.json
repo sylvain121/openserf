@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-09",
+  "request": {
+    "model": "flux1-schnell",
+    "prompt": "An original medieval strategy-game player portrait: an older woman with silver hair and a modest brown hood. Head and shoulders, facing slightly front-left, friendly distinctive face, simple linen clothing, vertical composition with entire head and shoulders visible, no cropped head. Coherent hand-painted 2D storybook gouache illustration, natural muted colors, gentle upper-left light and clear silhouette. Single person on a uniform pure magenta #FF00FF background. No landscape, border, letters, text, emblem or cast shadow. Original design, do not use or imitate existing game artwork.",
+    "width": 768,
+    "height": 1536,
+    "steps": 4,
+    "guidance": 0.0,
+    "seed": 992007,
+    "num_images": 1
+  },
+  "response_model": "flux1-schnell",
+  "response_seed": 992007,
+  "source_file": "274-face-07-source.png",
+  "player_face": 7,
+  "icon_index": 274,
+  "status": "unreviewed portrait concept; not integrated"
+}

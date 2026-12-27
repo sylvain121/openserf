@@ -1,0 +1,110 @@
+{
+  "status": "unvalidated prototype; not integrated",
+  "source": "flux_buildings/154-farm-source.png",
+  "source_sha256": "f546f41015e4b890d035c2bed0c1a1ff1f46b608d6f77c604d41166997ec28a8",
+  "generation_record": "flux_buildings/154-farm-generation.json",
+  "method": "manual 4x-antialiased polygon and magenta threshold; aspect-preserving bottom-centered Lanczos fit",
+  "polygon": [
+    [
+      225,
+      200
+    ],
+    [
+      750,
+      200
+    ],
+    [
+      750,
+      452
+    ],
+    [
+      722,
+      465
+    ],
+    [
+      720,
+      535
+    ],
+    [
+      714,
+      640
+    ],
+    [
+      608,
+      696
+    ],
+    [
+      617,
+      719
+    ],
+    [
+      622,
+      728
+    ],
+    [
+      579,
+      759
+    ],
+    [
+      558,
+      763
+    ],
+    [
+      534,
+      745
+    ],
+    [
+      525,
+      742
+    ],
+    [
+      525,
+      755
+    ],
+    [
+      481,
+      780
+    ],
+    [
+      265,
+      658
+    ],
+    [
+      263,
+      473
+    ],
+    [
+      226,
+      473
+    ]
+  ],
+  "magenta_key": "r>100 and r>1.35*g and b>1.20*g",
+  "cutout_bounds": [
+    237,
+    213,
+    739,
+    783
+  ],
+  "cutout_canvas": [
+    1024,
+    1024
+  ],
+  "fitted_hd_canvas": [
+    1024,
+    688
+  ],
+  "fitted_hd_content_size": [
+    502,
+    570
+  ],
+  "native_size": [
+    64,
+    43
+  ],
+  "map_object_index": 154,
+  "offset_x": -32,
+  "offset_y": -28,
+  "delta_x": 1,
+  "delta_y": 0,
+  "caveats": "manual boundary and steps may retain small artifacts; doorway, anchor, size, construction overlays and shadow require in-game review"
+}

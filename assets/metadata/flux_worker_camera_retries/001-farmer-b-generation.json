@@ -1,0 +1,19 @@
+{
+  "date_utc": "2026-12-10T06:31:28.839954+00:00",
+  "request": {
+    "model": "flux1-schnell",
+    "prompt": "Exactly one full body original 2D strategy-game character: a human adult farm worker with ordinary human features, wearing a brown linen apron over a light tan tunic, facing three-quarter front left. A slightly elevated three-quarter isometric camera looking diagonally down at the person, showing the top of the head and shoulders while keeping the body clear; not a straight-on portrait and not a vertical overhead view. Compact friendly adult human proportions, neutral pose, empty hands, both feet visible. Matte hand-painted gouache, muted natural colors, warm upper-left light. A flat uniform pure magenta #FF00FF background. No floor, pedestal, ground, cast shadow, animal, other person, text or border. Original design, do not imitate existing game art.",
+    "width": 1024,
+    "height": 1024,
+    "steps": 4,
+    "guidance": 0.0,
+    "seed": 998401,
+    "num_images": 1
+  },
+  "response_model": "flux1-schnell",
+  "response_seed": 998401,
+  "source_file": "001-farmer-b-source.png",
+  "serf_type": 12,
+  "direction": "facing three-quarter front left",
+  "status": "unreviewed concept, not a split animation or game sprite"
+}

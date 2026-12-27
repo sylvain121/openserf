@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-10",
+  "request": {
+    "model": "flux1-schnell",
+    "prompt": "One square medieval strategy game UI button, front view. A simple rectangular dark oak border along the image edges, warm brown wooden inset, centered large pictogram: a simple bar graph of exactly three gold vertical rectangular bars of increasing height from left to right, no axes or marks. Restrained hand-painted gouache, warm earthy palette, clear silhouette, very simple high-contrast shapes readable at 32 by 32 pixels. One button only, no extra symbols, no text, no letters, no numbers, no watermark. Original artwork, do not use or imitate existing game artwork.",
+    "width": 768,
+    "height": 768,
+    "steps": 4,
+    "guidance": 0.0,
+    "seed": 121012,
+    "num_images": 1
+  },
+  "response_model": "flux1-schnell",
+  "response_seed": 121012,
+  "source_file": "012-statistics-source.png",
+  "source_sha256": "0c78a7ddca303bb918ad4db7b536fcfa5de62a05a2cee115026db110902638ec",
+  "potential_family": "panel_button",
+  "potential_index": 12,
+  "status": "unreviewed concept; not integrated"
+}

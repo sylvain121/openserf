@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-09",
+  "request": {
+    "model": "flux1-schnell",
+    "prompt": "A simple warm parchment background with very subtle irregular fibers and softly darkened edges, light center reserved for overlaid game credits, no text, no handwriting, no logos, no frame. Flat straight-on view, subtle hand-painted paper texture. Original artwork, no existing game artwork.",
+    "width": 1280,
+    "height": 768,
+    "steps": 4,
+    "guidance": 0.0,
+    "seed": 960013,
+    "num_images": 1
+  },
+  "response_model": "flux1-schnell",
+  "response_seed": 960013,
+  "source_file": "credits_bg-000-art-source.png",
+  "family": "credits_bg",
+  "index": 0,
+  "status": "unreviewed interface concept; not integrated"
+}

@@ -1,0 +1,72 @@
+{
+  "status": "experimental high-resolution layers only; not mapped, validated or integrated",
+  "method": "magenta threshold, horizontal head/body partition, approximate green-tunic RGB threshold; mask is a separate guide, not engine-ready",
+  "candidates": [
+    {
+      "source": "../000-worker-front-source.png",
+      "index": 0,
+      "split_y": 210,
+      "canvas": [
+        1024,
+        1024
+      ],
+      "team_mask_pixels": 100336,
+      "note": "approximate segmentation; no game sprite index or anchor assigned"
+    },
+    {
+      "source": "../001-worker-front-right-source.png",
+      "index": 1,
+      "split_y": 190,
+      "canvas": [
+        1024,
+        1024
+      ],
+      "team_mask_pixels": 95165,
+      "note": "approximate segmentation; no game sprite index or anchor assigned"
+    },
+    {
+      "source": "../002-worker-right-source.png",
+      "index": 2,
+      "split_y": 183,
+      "canvas": [
+        1024,
+        1024
+      ],
+      "team_mask_pixels": 71025,
+      "note": "approximate segmentation; no game sprite index or anchor assigned"
+    },
+    {
+      "source": "../003-worker-back-right-source.png",
+      "index": 3,
+      "split_y": 178,
+      "canvas": [
+        1024,
+        1024
+      ],
+      "team_mask_pixels": 99045,
+      "note": "approximate segmentation; no game sprite index or anchor assigned"
+    },
+    {
+      "source": "../004-worker-back-source.png",
+      "index": 4,
+      "split_y": 180,
+      "canvas": [
+        1024,
+        1024
+      ],
+      "team_mask_pixels": 111741,
+      "note": "approximate segmentation; no game sprite index or anchor assigned"
+    },
+    {
+      "source": "../005-worker-front-left-source.png",
+      "index": 5,
+      "split_y": 205,
+      "canvas": [
+        1024,
+        1024
+      ],
+      "team_mask_pixels": 96686,
+      "note": "approximate segmentation; no game sprite index or anchor assigned"
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "source": "192-stock-source.png",
+  "method": "manual source-coordinate polygon and red/magenta threshold; Lanczos fit with bottom alignment",
+  "polygon": [
+    [
+      264,
+      339
+    ],
+    [
+      638,
+      183
+    ],
+    [
+      647,
+      189
+    ],
+    [
+      757,
+      321
+    ],
+    [
+      757,
+      333
+    ],
+    [
+      750,
+      336
+    ],
+    [
+      750,
+      575
+    ],
+    [
+      480,
+      721
+    ],
+    [
+      422,
+      694
+    ],
+    [
+      405,
+      700
+    ],
+    [
+      310,
+      650
+    ],
+    [
+      270,
+      643
+    ],
+    [
+      270,
+      352
+    ],
+    [
+      264,
+      351
+    ]
+  ],
+  "hd_canvas": [
+    1024,
+    1024
+  ],
+  "cutout_bounds": [
+    263,
+    182,
+    759,
+    724
+  ],
+  "native_size": [
+    64,
+    55
+  ],
+  "native_content_size": [
+    50,
+    55
+  ],
+  "status": "candidate pending visual and in-game review; building placement and overlays need validation"
+}

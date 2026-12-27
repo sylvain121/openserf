@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-10",
+  "request": {
+    "model": "flux1-schnell",
+    "prompt": "One square medieval strategy game UI button, front view. A simple rectangular dark oak border along the image edges, warm brown wooden inset, centered large pictogram: one dark mine tunnel entrance framed in timber, with a single pickaxe laid diagonally in front. Restrained hand-painted gouache, warm earthy palette, clear silhouette, very simple high-contrast shapes readable at 32 by 32 pixels. One button only, no extra symbols, no text, no letters, no numbers, no watermark. Original artwork, do not use or imitate existing game artwork.",
+    "width": 768,
+    "height": 768,
+    "steps": 4,
+    "guidance": 0.0,
+    "seed": 121002,
+    "num_images": 1
+  },
+  "response_model": "flux1-schnell",
+  "response_seed": 121002,
+  "source_file": "002-mine-source.png",
+  "source_sha256": "3fe53332d36ea1ce793ca86fd1a9e71218172ea1761b17ef62b536d6ea9afd5c",
+  "potential_family": "panel_button",
+  "potential_index": 2,
+  "status": "unreviewed concept; not integrated"
+}

@@ -1,0 +1,98 @@
+{
+  "source": "isolated-cutout-hd.png",
+  "method": "single cutout progressively scaled, Lanczos, bottom-centered; placeholder stages not new independent Flux generations",
+  "status": "requires in-game validation; shape does not change except scale",
+  "candidates": [
+    {
+      "map_object_index": 65,
+      "native_size": [
+        32,
+        27
+      ],
+      "scale": 0.9,
+      "content_size": [
+        23,
+        22
+      ],
+      "file": "065-candidate.png"
+    },
+    {
+      "map_object_index": 66,
+      "native_size": [
+        32,
+        25
+      ],
+      "scale": 0.8,
+      "content_size": [
+        21,
+        20
+      ],
+      "file": "066-candidate.png"
+    },
+    {
+      "map_object_index": 67,
+      "native_size": [
+        32,
+        22
+      ],
+      "scale": 0.7,
+      "content_size": [
+        19,
+        18
+      ],
+      "file": "067-candidate.png"
+    },
+    {
+      "map_object_index": 68,
+      "native_size": [
+        32,
+        20
+      ],
+      "scale": 0.6,
+      "content_size": [
+        16,
+        15
+      ],
+      "file": "068-candidate.png"
+    },
+    {
+      "map_object_index": 69,
+      "native_size": [
+        32,
+        15
+      ],
+      "scale": 0.48,
+      "content_size": [
+        13,
+        12
+      ],
+      "file": "069-candidate.png"
+    },
+    {
+      "map_object_index": 70,
+      "native_size": [
+        32,
+        15
+      ],
+      "scale": 0.36,
+      "content_size": [
+        9,
+        9
+      ],
+      "file": "070-candidate.png"
+    },
+    {
+      "map_object_index": 71,
+      "native_size": [
+        32,
+        15
+      ],
+      "scale": 0.24,
+      "content_size": [
+        6,
+        6
+      ],
+      "file": "071-candidate.png"
+    }
+  ]
+}

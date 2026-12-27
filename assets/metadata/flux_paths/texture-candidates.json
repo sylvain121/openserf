@@ -1,0 +1,172 @@
+{
+  "status": "unreviewed; not integrated",
+  "method": "half-period offset with linear blending across center seams in each axis, then Lanczos resize",
+  "known_issues": "snow 006 has snowflake motifs; snow 007 resembles torn paper; crossing 009 needs orientation review",
+  "candidates": [
+    {
+      "family": "map_ground",
+      "index": 32,
+      "source": "map_ground-032-water-source.png",
+      "hd_candidate": "map_ground-032-water-seam-candidate-hd.png",
+      "native_candidate": "native_candidates/map_ground/032.png",
+      "hd_size": [
+        1024,
+        640
+      ],
+      "native_size": [
+        32,
+        20
+      ]
+    },
+    {
+      "family": "path_ground",
+      "index": 0,
+      "source": "path_ground-000-grassland-road-0-source.png",
+      "hd_candidate": "path_ground-000-grassland-road-0-seam-candidate-hd.png",
+      "native_candidate": "native_candidates/path_ground/000.png",
+      "hd_size": [
+        1024,
+        640
+      ],
+      "native_size": [
+        32,
+        20
+      ]
+    },
+    {
+      "family": "path_ground",
+      "index": 1,
+      "source": "path_ground-001-grassland-road-1-source.png",
+      "hd_candidate": "path_ground-001-grassland-road-1-seam-candidate-hd.png",
+      "native_candidate": "native_candidates/path_ground/001.png",
+      "hd_size": [
+        1024,
+        640
+      ],
+      "native_size": [
+        32,
+        20
+      ]
+    },
+    {
+      "family": "path_ground",
+      "index": 2,
+      "source": "path_ground-002-grassland-road-2-source.png",
+      "hd_candidate": "path_ground-002-grassland-road-2-seam-candidate-hd.png",
+      "native_candidate": "native_candidates/path_ground/002.png",
+      "hd_size": [
+        1024,
+        640
+      ],
+      "native_size": [
+        32,
+        20
+      ]
+    },
+    {
+      "family": "path_ground",
+      "index": 3,
+      "source": "path_ground-003-desert-road-0-source.png",
+      "hd_candidate": "path_ground-003-desert-road-0-seam-candidate-hd.png",
+      "native_candidate": "native_candidates/path_ground/003.png",
+      "hd_size": [
+        1024,
+        640
+      ],
+      "native_size": [
+        32,
+        20
+      ]
+    },
+    {
+      "family": "path_ground",
+      "index": 4,
+      "source": "path_ground-004-desert-road-1-source.png",
+      "hd_candidate": "path_ground-004-desert-road-1-seam-candidate-hd.png",
+      "native_candidate": "native_candidates/path_ground/004.png",
+      "hd_size": [
+        1024,
+        640
+      ],
+      "native_size": [
+        32,
+        20
+      ]
+    },
+    {
+      "family": "path_ground",
+      "index": 5,
+      "source": "path_ground-005-desert-road-2-source.png",
+      "hd_candidate": "path_ground-005-desert-road-2-seam-candidate-hd.png",
+      "native_candidate": "native_candidates/path_ground/005.png",
+      "hd_size": [
+        1024,
+        640
+      ],
+      "native_size": [
+        32,
+        20
+      ]
+    },
+    {
+      "family": "path_ground",
+      "index": 6,
+      "source": "path_ground-006-snow-road-0-source.png",
+      "hd_candidate": "path_ground-006-snow-road-0-seam-candidate-hd.png",
+      "native_candidate": "native_candidates/path_ground/006.png",
+      "hd_size": [
+        1024,
+        640
+      ],
+      "native_size": [
+        32,
+        20
+      ]
+    },
+    {
+      "family": "path_ground",
+      "index": 7,
+      "source": "path_ground-007-snow-road-1-source.png",
+      "hd_candidate": "path_ground-007-snow-road-1-seam-candidate-hd.png",
+      "native_candidate": "native_candidates/path_ground/007.png",
+      "hd_size": [
+        1024,
+        640
+      ],
+      "native_size": [
+        32,
+        20
+      ]
+    },
+    {
+      "family": "path_ground",
+      "index": 8,
+      "source": "path_ground-008-snow-road-2-source.png",
+      "hd_candidate": "path_ground-008-snow-road-2-seam-candidate-hd.png",
+      "native_candidate": "native_candidates/path_ground/008.png",
+      "hd_size": [
+        1024,
+        640
+      ],
+      "native_size": [
+        32,
+        20
+      ]
+    },
+    {
+      "family": "path_ground",
+      "index": 9,
+      "source": "path_ground-009-water-crossing-source.png",
+      "hd_candidate": "path_ground-009-water-crossing-seam-candidate-hd.png",
+      "native_candidate": "native_candidates/path_ground/009.png",
+      "hd_size": [
+        1024,
+        640
+      ],
+      "native_size": [
+        32,
+        20
+      ]
+    }
+  ]
+}

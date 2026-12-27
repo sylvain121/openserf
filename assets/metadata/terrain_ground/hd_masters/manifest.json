@@ -1,0 +1,50 @@
+{
+  "status": "recovered original Flux master copies",
+  "method": "copied from temporary terrain-masters; verified Lanczos reduction matches native PNG pixel-for-pixel",
+  "sources": [
+    {
+      "family": "grass",
+      "index": 0,
+      "seed": 421100,
+      "file": "grass-000-source.png",
+      "size": [
+        768,
+        480
+      ],
+      "native_pixel_exact": true
+    },
+    {
+      "family": "tundra",
+      "index": 0,
+      "seed": 421101,
+      "file": "tundra-000-source.png",
+      "size": [
+        768,
+        480
+      ],
+      "native_pixel_exact": true
+    },
+    {
+      "family": "snow",
+      "index": 0,
+      "seed": 421102,
+      "file": "snow-000-source.png",
+      "size": [
+        768,
+        480
+      ],
+      "native_pixel_exact": true
+    },
+    {
+      "family": "desert",
+      "index": 0,
+      "seed": 421103,
+      "file": "desert-000-source.png",
+      "size": [
+        768,
+        480
+      ],
+      "native_pixel_exact": true
+    }
+  ]
+}

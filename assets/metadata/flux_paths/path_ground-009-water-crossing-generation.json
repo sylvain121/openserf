@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-09",
+  "request": {
+    "model": "flux1-schnell",
+    "prompt": "An original seamless uniform material texture swatch for a hand-painted 2D medieval strategy game: weathered medium brown timber planks, a flat wooden crossing surface. Straight-down orthographic flat surface fills the complete rectangular canvas all the way to every edge. The texture must tile in all directions with no visible seam. Restrained gouache brushwork, subtle natural color variation, very quiet detail designed to remain legible at 32 by 20 pixels. No separate object, no border, tile shape, diamond, frame, text, horizon, cast shadow or perspective. Original artwork, do not use or imitate existing game artwork.",
+    "width": 1024,
+    "height": 640,
+    "steps": 4,
+    "guidance": 0.0,
+    "seed": 970009,
+    "num_images": 1
+  },
+  "response_model": "flux1-schnell",
+  "response_seed": 970009,
+  "source_file": "path_ground-009-water-crossing-source.png",
+  "family": "path_ground",
+  "index": 9,
+  "status": "unreviewed HD texture; not integrated"
+}

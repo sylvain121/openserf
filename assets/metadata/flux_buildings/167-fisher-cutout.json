@@ -1,0 +1,117 @@
+{
+  "source": "167-fisher-source.png",
+  "method": "manual polygon with magenta/red color threshold, antialiased 4x polygon, Lanczos fit with bottom alignment",
+  "polygon": [
+    [
+      228,
+      330
+    ],
+    [
+      327,
+      236
+    ],
+    [
+      611,
+      111
+    ],
+    [
+      612,
+      105
+    ],
+    [
+      651,
+      88
+    ],
+    [
+      713,
+      113
+    ],
+    [
+      712,
+      165
+    ],
+    [
+      779,
+      348
+    ],
+    [
+      779,
+      361
+    ],
+    [
+      749,
+      350
+    ],
+    [
+      751,
+      638
+    ],
+    [
+      740,
+      650
+    ],
+    [
+      680,
+      678
+    ],
+    [
+      680,
+      696
+    ],
+    [
+      607,
+      726
+    ],
+    [
+      575,
+      721
+    ],
+    [
+      574,
+      710
+    ],
+    [
+      484,
+      758
+    ],
+    [
+      277,
+      640
+    ],
+    [
+      277,
+      469
+    ],
+    [
+      266,
+      463
+    ],
+    [
+      265,
+      342
+    ],
+    [
+      234,
+      344
+    ]
+  ],
+  "hd_canvas": [
+    1024,
+    1024
+  ],
+  "cutout_bounds": [
+    226,
+    87,
+    782,
+    761
+  ],
+  "native_size": [
+    32,
+    29
+  ],
+  "native_content_size": [
+    24,
+    29
+  ],
+  "status": "candidate pending visual and in-game review; roof and door overlays may need alignment"
+}

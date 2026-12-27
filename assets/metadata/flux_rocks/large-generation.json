@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-09",
+  "request": {
+    "model": "flux1-schnell",
+    "prompt": "One single isolated natural rock formation for an original 2D isometric strategy game. Elevated three-quarter view. Hand-painted gouache illustration, muted cool gray stone with warm sunlit edges, subtle crevices, crisp silhouette, warm upper-left lighting, readable at tiny pixel size. Only the rock itself. No terrain, no plinth, no ground tile, no grass, no plants, no shadows outside the rock, no background objects, no text, no frame. Uniform flat pure magenta #FF00FF background, completely clean silhouette, centered with margin. Original artwork, do not refer to or imitate existing game artwork. A single massive irregular rounded boulder, wide and tall, with a few angular facets and small fine cracks.",
+    "width": 1024,
+    "height": 1024,
+    "steps": 4,
+    "guidance": 0.0,
+    "seed": 916401,
+    "num_images": 1
+  },
+  "response_model": "flux1-schnell",
+  "response_seed": 916401,
+  "source_file": "large-source.png"
+}

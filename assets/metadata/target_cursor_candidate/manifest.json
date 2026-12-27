@@ -1,0 +1,17 @@
+{
+  "status": "unvalidated original procedural cursor; not integrated",
+  "family": "cursor",
+  "index": 0,
+  "native_size": [
+    16,
+    16
+  ],
+  "hotspot": [
+    8,
+    8
+  ],
+  "hotspot_source": "VideoSDL::set_cursor in src/video-sdl.cc",
+  "origin": "original hand-drawn pixel geometry; no game sprite used",
+  "hd": "32x nearest-neighbor enlargement of native bitmap",
+  "caveats": "OS cursor rendering and visibility need interactive testing"
+}

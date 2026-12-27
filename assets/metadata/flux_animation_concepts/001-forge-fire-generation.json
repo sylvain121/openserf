@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-09",
+  "request": {
+    "model": "flux1-schnell",
+    "prompt": "One original isolated hand-painted 2D strategy-game effect concept: a single compact orange-yellow flame with a few red tongues. Elevated three-quarter view, clear readable silhouette, natural colors, gentle upper-left light, restrained gouache details. Entire subject centered against uniform pure magenta #FF00FF. No people, scenery, pedestal, ground tile, border, letters, text, extra objects or cast shadow. Original artwork, do not use or imitate existing game artwork.",
+    "width": 1024,
+    "height": 1024,
+    "steps": 4,
+    "guidance": 0.0,
+    "seed": 990001,
+    "num_images": 1
+  },
+  "response_model": "flux1-schnell",
+  "response_seed": 990001,
+  "source_file": "001-forge-fire-source.png",
+  "potential_family": "game_object",
+  "potential_indices": [
+    127,
+    128,
+    129,
+    130,
+    131,
+    132,
+    133,
+    134
+  ],
+  "status": "unreviewed concept, not a complete animation"
+}

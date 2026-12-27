@@ -1,0 +1,18 @@
+{
+  "date_utc": "2026-12-10T06:09:17.127150+00:00",
+  "request": {
+    "model": "flux1-schnell",
+    "prompt": "Exactly one slender green wheat plant with three long narrow leaves and no grain head. A single whole isolated plant, from tip to base, upright and centered with generous margin. The plant floats on a completely flat uniform pure magenta #FF00FF background; its stem ends directly in magenta. No soil, ground, platform, pot, field, other plant, shadow, writing, outline or border. Original hand-painted 2D strategy-game art, simple natural colors, gentle upper-left light. A slightly elevated three-quarter view: see a little from above while the plant remains clearly upright, not a top-down view. Original design; do not copy existing game artwork.",
+    "width": 768,
+    "height": 1024,
+    "steps": 4,
+    "guidance": 0.0,
+    "seed": 998101,
+    "num_images": 1
+  },
+  "response_model": "flux1-schnell",
+  "response_seed": 998101,
+  "source_file": "001-young-wheat-source.png",
+  "element": "young-wheat",
+  "status": "unreviewed isolated concept; no crop stages or game sprite mapping yet"
+}

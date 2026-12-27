@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-09",
+  "request": {
+    "model": "flux1-schnell",
+    "prompt": "Single seamless repeating ground-texture swatch for a hand-painted 2D strategy game, viewed straight down with orthographic flat projection. Flat ground surface fills the complete rectangular image right to every edge and continues beyond all four edges. This is only the surface texture, not a complete tile or block: no diamond shape, raised edge, border, grid, panel, frame, horizon, perspective or shadows. Matte painted gouache-like texture, broad quiet color variation, very sparse simple brush marks, restrained detail designed to survive reduction to 32x20 pixels. No focal objects, no large plants, no stones, no paths, no objects, no text. Create a fresh subtle natural variation of this same terrain family; maintain a coherent calm palette and consistent scale. Original design, no existing game artwork. Temperate meadow grass: muted medium green turf with subtle olive and yellow-green variation, sparse tiny short grass strokes, no flowers.",
+    "width": 768,
+    "height": 480,
+    "steps": 4,
+    "guidance": 0.0,
+    "seed": 421112,
+    "num_images": 1
+  },
+  "response_model": "flux1-schnell",
+  "response_seed": 421112,
+  "source_file": "grass-003-regenerated.png",
+  "family": "grass",
+  "variant": 3,
+  "native_comparison": {
+    "pixel_exact": true,
+    "mean_absolute_error": 0.0
+  },
+  "status": "regenerated, not the preserved original source; native asset unchanged"
+}

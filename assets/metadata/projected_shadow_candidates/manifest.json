@@ -1,0 +1,449 @@
+{
+  "status": "unvalidated geometric shadow candidates, not integrated",
+  "method": "project native candidate alpha toward lower right using shear .30 and vertical scale .22, blur .35px, opacity .34",
+  "hd": "16x processing of native sprites; not independently generated images",
+  "source_of_sizes_and_offsets": "native-sprite-inventory.json",
+  "caveats": "flat-ground projection, lighting direction, object anchors, slope and clipping need visual in-game review",
+  "candidates": [
+    {
+      "index": 0,
+      "source": "flux_tree_concepts/animation_candidates/000.png",
+      "native_size": [
+        48,
+        30
+      ],
+      "offset_x": -16,
+      "offset_y": -29,
+      "empty": false
+    },
+    {
+      "index": 1,
+      "source": "flux_tree_concepts/animation_candidates/001.png",
+      "native_size": [
+        48,
+        30
+      ],
+      "offset_x": -16,
+      "offset_y": -29,
+      "empty": false
+    },
+    {
+      "index": 2,
+      "source": "flux_tree_concepts/animation_candidates/002.png",
+      "native_size": [
+        48,
+        30
+      ],
+      "offset_x": -16,
+      "offset_y": -29,
+      "empty": false
+    },
+    {
+      "index": 3,
+      "source": "flux_tree_concepts/animation_candidates/003.png",
+      "native_size": [
+        48,
+        30
+      ],
+      "offset_x": -16,
+      "offset_y": -29,
+      "empty": false
+    },
+    {
+      "index": 4,
+      "source": "flux_tree_concepts/animation_candidates/004.png",
+      "native_size": [
+        48,
+        30
+      ],
+      "offset_x": -16,
+      "offset_y": -29,
+      "empty": false
+    },
+    {
+      "index": 5,
+      "source": "flux_tree_concepts/animation_candidates/005.png",
+      "native_size": [
+        48,
+        30
+      ],
+      "offset_x": -16,
+      "offset_y": -29,
+      "empty": false
+    },
+    {
+      "index": 6,
+      "source": "flux_tree_concepts/animation_candidates/006.png",
+      "native_size": [
+        48,
+        30
+      ],
+      "offset_x": -16,
+      "offset_y": -29,
+      "empty": false
+    },
+    {
+      "index": 7,
+      "source": "flux_tree_concepts/animation_candidates/007.png",
+      "native_size": [
+        48,
+        30
+      ],
+      "offset_x": -16,
+      "offset_y": -29,
+      "empty": false
+    },
+    {
+      "index": 8,
+      "source": "flux_tree_concepts/animation_candidates/008.png",
+      "native_size": [
+        32,
+        32
+      ],
+      "offset_x": -8,
+      "offset_y": -31,
+      "empty": false
+    },
+    {
+      "index": 9,
+      "source": "flux_tree_concepts/animation_candidates/009.png",
+      "native_size": [
+        32,
+        32
+      ],
+      "offset_x": -8,
+      "offset_y": -31,
+      "empty": false
+    },
+    {
+      "index": 10,
+      "source": "flux_tree_concepts/animation_candidates/010.png",
+      "native_size": [
+        32,
+        32
+      ],
+      "offset_x": -8,
+      "offset_y": -31,
+      "empty": false
+    },
+    {
+      "index": 11,
+      "source": "flux_tree_concepts/animation_candidates/011.png",
+      "native_size": [
+        32,
+        32
+      ],
+      "offset_x": -8,
+      "offset_y": -31,
+      "empty": false
+    },
+    {
+      "index": 12,
+      "source": "flux_tree_concepts/animation_candidates/012.png",
+      "native_size": [
+        32,
+        32
+      ],
+      "offset_x": -8,
+      "offset_y": -31,
+      "empty": false
+    },
+    {
+      "index": 13,
+      "source": "flux_tree_concepts/animation_candidates/013.png",
+      "native_size": [
+        32,
+        32
+      ],
+      "offset_x": -8,
+      "offset_y": -31,
+      "empty": false
+    },
+    {
+      "index": 14,
+      "source": "flux_tree_concepts/animation_candidates/014.png",
+      "native_size": [
+        32,
+        32
+      ],
+      "offset_x": -8,
+      "offset_y": -31,
+      "empty": false
+    },
+    {
+      "index": 15,
+      "source": "flux_tree_concepts/animation_candidates/015.png",
+      "native_size": [
+        32,
+        32
+      ],
+      "offset_x": -8,
+      "offset_y": -31,
+      "empty": false
+    },
+    {
+      "index": 16,
+      "source": "flux_tree_concepts/animation_candidates/016.png",
+      "native_size": [
+        48,
+        30
+      ],
+      "offset_x": -16,
+      "offset_y": -31,
+      "empty": false
+    },
+    {
+      "index": 17,
+      "source": "flux_tree_concepts/animation_candidates/017.png",
+      "native_size": [
+        48,
+        30
+      ],
+      "offset_x": -16,
+      "offset_y": -31,
+      "empty": false
+    },
+    {
+      "index": 18,
+      "source": "flux_tree_concepts/animation_candidates/018.png",
+      "native_size": [
+        48,
+        30
+      ],
+      "offset_x": -16,
+      "offset_y": -31,
+      "empty": false
+    },
+    {
+      "index": 19,
+      "source": "flux_tree_concepts/animation_candidates/019.png",
+      "native_size": [
+        48,
+        30
+      ],
+      "offset_x": -16,
+      "offset_y": -31,
+      "empty": false
+    },
+    {
+      "index": 20,
+      "source": "flux_tree_concepts/animation_candidates/020.png",
+      "native_size": [
+        48,
+        21
+      ],
+      "offset_x": -16,
+      "offset_y": -19,
+      "empty": false
+    },
+    {
+      "index": 21,
+      "source": "flux_tree_concepts/animation_candidates/021.png",
+      "native_size": [
+        48,
+        21
+      ],
+      "offset_x": -16,
+      "offset_y": -19,
+      "empty": false
+    },
+    {
+      "index": 22,
+      "source": "flux_tree_concepts/animation_candidates/022.png",
+      "native_size": [
+        48,
+        21
+      ],
+      "offset_x": -16,
+      "offset_y": -19,
+      "empty": false
+    },
+    {
+      "index": 23,
+      "source": "flux_tree_concepts/animation_candidates/023.png",
+      "native_size": [
+        48,
+        21
+      ],
+      "offset_x": -16,
+      "offset_y": -19,
+      "empty": false
+    },
+    {
+      "index": 64,
+      "source": "flux_rocks/064-candidate.png",
+      "native_size": [
+        48,
+        27
+      ],
+      "offset_x": -16,
+      "offset_y": -18,
+      "empty": false
+    },
+    {
+      "index": 65,
+      "source": "flux_rocks/065-candidate.png",
+      "native_size": [
+        48,
+        27
+      ],
+      "offset_x": -16,
+      "offset_y": -18,
+      "empty": false
+    },
+    {
+      "index": 66,
+      "source": "flux_rocks/066-candidate.png",
+      "native_size": [
+        48,
+        25
+      ],
+      "offset_x": -16,
+      "offset_y": -16,
+      "empty": false
+    },
+    {
+      "index": 67,
+      "source": "flux_rocks/067-candidate.png",
+      "native_size": [
+        48,
+        22
+      ],
+      "offset_x": -16,
+      "offset_y": -16,
+      "empty": false
+    },
+    {
+      "index": 68,
+      "source": "flux_rocks/068-candidate.png",
+      "native_size": [
+        48,
+        20
+      ],
+      "offset_x": -16,
+      "offset_y": -14,
+      "empty": false
+    },
+    {
+      "index": 69,
+      "source": "flux_rocks/069-candidate.png",
+      "native_size": [
+        48,
+        15
+      ],
+      "offset_x": -16,
+      "offset_y": -9,
+      "empty": false
+    },
+    {
+      "index": 70,
+      "source": "flux_rocks/070-candidate.png",
+      "native_size": [
+        48,
+        15
+      ],
+      "offset_x": -16,
+      "offset_y": -9,
+      "empty": false
+    },
+    {
+      "index": 71,
+      "source": "flux_rocks/071-candidate.png",
+      "native_size": [
+        48,
+        15
+      ],
+      "offset_x": -16,
+      "offset_y": -9,
+      "empty": false
+    },
+    {
+      "index": 80,
+      "source": "flux_environment/080-water-stone-large-native-candidate.png",
+      "native_size": [
+        32,
+        10
+      ],
+      "offset_x": -8,
+      "offset_y": -7,
+      "empty": false
+    },
+    {
+      "index": 82,
+      "source": "flux_environment/082-cactus-large-native-candidate.png",
+      "native_size": [
+        32,
+        20
+      ],
+      "offset_x": -8,
+      "offset_y": -18,
+      "empty": false
+    },
+    {
+      "index": 83,
+      "source": "flux_environment/083-cactus-small-native-candidate.png",
+      "native_size": [
+        32,
+        20
+      ],
+      "offset_x": -8,
+      "offset_y": -18,
+      "empty": false
+    },
+    {
+      "index": 167,
+      "source": "flux_buildings/167-fisher-native-candidate.png",
+      "native_size": [
+        48,
+        29
+      ],
+      "offset_x": -16,
+      "offset_y": -21,
+      "empty": false
+    },
+    {
+      "index": 168,
+      "source": "flux_buildings/168-lumberjack-native-candidate.png",
+      "native_size": [
+        48,
+        23
+      ],
+      "offset_x": -16,
+      "offset_y": -19,
+      "empty": false
+    },
+    {
+      "index": 170,
+      "source": "flux_buildings/170-forester-native-candidate.png",
+      "native_size": [
+        48,
+        25
+      ],
+      "offset_x": -16,
+      "offset_y": -20,
+      "empty": false
+    },
+    {
+      "index": 178,
+      "source": "castle_isolation_experiments/001-cutout-experiment-v2/178-native-candidate.png",
+      "native_size": [
+        80,
+        97
+      ],
+      "offset_x": -32,
+      "offset_y": -78,
+      "empty": false
+    },
+    {
+      "index": 192,
+      "source": "flux_buildings/192-stock-native-candidate.png",
+      "native_size": [
+        80,
+        55
+      ],
+      "offset_x": -32,
+      "offset_y": -36,
+      "empty": false
+    }
+  ]
+}

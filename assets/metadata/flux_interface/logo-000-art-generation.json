@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-09",
+  "request": {
+    "model": "flux1-schnell",
+    "prompt": "A single original medieval heraldic emblem: an understated bronze compass rose above a small stone tower, centered as a vertical icon on a uniform pure magenta background. Hand-painted 2D strategy-game interface art, warm light, no lettering, no typography, no frame, no existing game marks, no floor or cast shadow. Original artwork, no existing game artwork.",
+    "width": 768,
+    "height": 1152,
+    "steps": 4,
+    "guidance": 0.0,
+    "seed": 960014,
+    "num_images": 1
+  },
+  "response_model": "flux1-schnell",
+  "response_seed": 960014,
+  "source_file": "logo-000-art-source.png",
+  "family": "logo",
+  "index": 0,
+  "status": "unreviewed interface concept; not integrated"
+}

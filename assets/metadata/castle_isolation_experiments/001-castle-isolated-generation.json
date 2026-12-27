@@ -1,0 +1,18 @@
+{
+  "date_utc": "2026-12-10T05:54:24.246693+00:00",
+  "request": {
+    "model": "flux1-schnell",
+    "prompt": "Isolated architectural illustration of one compact medieval fortified keep, pale limestone with two small turrets, red tiled roofs and a wooden front gate, viewed elevated three-quarter from front left. Draw the building only, like a die-cut sticker: its outer edge follows the walls and roof precisely, and the walls terminate at the bottom with nothing under them. No terrain, platform, stand, floor, landscape, vegetation, people, drop shadow, labels or frame. Solid vivid magenta background. Original matte gouache strategy-game sprite, warm soft light, simple readable silhouette. Do not imitate existing game artwork.",
+    "width": 1024,
+    "height": 1024,
+    "steps": 4,
+    "guidance": 0.0,
+    "seed": 996101,
+    "num_images": 1
+  },
+  "response_model": "flux1-schnell",
+  "response_seed": 996101,
+  "source_file": "001-castle-isolated-source.png",
+  "map_object_index": 178,
+  "status": "unreviewed HD source; not integrated"
+}

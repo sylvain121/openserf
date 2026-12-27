@@ -1,0 +1,116 @@
+{
+  "status": "unvalidated alternative, not integrated",
+  "sources": [
+    "../stage_candidates_v3/",
+    "../../terrain_ground/hd_masters/desert-000-source.png"
+  ],
+  "method": "tint Flux desert texture brown, clip to flat translucent rhombus, overlay wheat composition",
+  "note": "soil is a procedural texture derivative, not a separate Flux generation; native plants retain opacity reinforcement",
+  "caveats": "may appear too geometric; canvas clipping, terrain slopes and shadows require in-game review",
+  "stages": [
+    {
+      "index": 97,
+      "size": [
+        32,
+        11
+      ],
+      "soil_center_y": 5.5
+    },
+    {
+      "index": 98,
+      "size": [
+        32,
+        11
+      ],
+      "soil_center_y": 5.5
+    },
+    {
+      "index": 99,
+      "size": [
+        32,
+        11
+      ],
+      "soil_center_y": 5.5
+    },
+    {
+      "index": 100,
+      "size": [
+        32,
+        11
+      ],
+      "soil_center_y": 5.5
+    },
+    {
+      "index": 101,
+      "size": [
+        32,
+        12
+      ],
+      "soil_center_y": 6
+    },
+    {
+      "index": 102,
+      "size": [
+        32,
+        14
+      ],
+      "soil_center_y": 8
+    },
+    {
+      "index": 113,
+      "size": [
+        32,
+        14
+      ],
+      "soil_center_y": 8
+    },
+    {
+      "index": 114,
+      "size": [
+        32,
+        14
+      ],
+      "soil_center_y": 8
+    },
+    {
+      "index": 115,
+      "size": [
+        32,
+        14
+      ],
+      "soil_center_y": 8
+    },
+    {
+      "index": 116,
+      "size": [
+        32,
+        14
+      ],
+      "soil_center_y": 8
+    },
+    {
+      "index": 117,
+      "size": [
+        32,
+        14
+      ],
+      "soil_center_y": 8
+    },
+    {
+      "index": 118,
+      "size": [
+        32,
+        14
+      ],
+      "soil_center_y": 8
+    },
+    {
+      "index": 103,
+      "size": [
+        32,
+        11
+      ],
+      "soil_center_y": 5.5
+    }
+  ]
+}

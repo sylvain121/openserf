@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-09",
+  "request": {
+    "model": "flux1-schnell",
+    "prompt": "One original isolated hand-painted 2D strategy-game effect concept: a few low, thin pale turquoise ripples on water, horizontal and gently curved. Elevated three-quarter view, clear readable silhouette, natural colors, gentle upper-left light, restrained gouache details. Entire subject centered against uniform pure magenta #FF00FF. No people, scenery, pedestal, ground tile, border, letters, text, extra objects or cast shadow. Original artwork, do not use or imitate existing game artwork.",
+    "width": 1024,
+    "height": 1024,
+    "steps": 4,
+    "guidance": 0.0,
+    "seed": 990000,
+    "num_images": 1
+  },
+  "response_model": "flux1-schnell",
+  "response_seed": 990000,
+  "source_file": "000-water-wave-source.png",
+  "potential_family": "map_waves",
+  "potential_indices": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+  ],
+  "status": "unreviewed concept, not a complete animation"
+}

@@ -1,0 +1,29 @@
+{
+  "source": "082-cactus-large-source.png",
+  "method": "green chroma mask, largest connected component and antialias fringe; Lanczos fit",
+  "polygon_or_crop": [
+    380,
+    90,
+    645,
+    915
+  ],
+  "hd_canvas": [
+    1024,
+    1024
+  ],
+  "cutout_bounds": [
+    393,
+    105,
+    638,
+    911
+  ],
+  "native_size": [
+    16,
+    20
+  ],
+  "native_content_size": [
+    6,
+    20
+  ],
+  "status": "candidate pending visual and in-game review"
+}

@@ -1,0 +1,18 @@
+{
+  "date_utc": "2026-12-10T05:53:20.824719+00:00",
+  "request": {
+    "model": "flux1-schnell",
+    "prompt": "A single freestanding medieval castle building as an isolated game asset. Compact pale stone square keep with two smaller round turrets, short crenellated walls, wooden gate and restrained red roofs. The walls end directly against a solid magenta background; the lowest stones form the bottom silhouette. No base, slab, pedestal, island, ground, grass, rocks, trees, cast shadow or other objects. Elevated three-quarter front-left view, warm light, original hand-painted 2D strategy-game illustration. Whole building centered with ample margin. Flat uniform #FF00FF background, no text or border. Do not copy or reference any existing game art.",
+    "width": 1024,
+    "height": 1024,
+    "steps": 4,
+    "guidance": 0.0,
+    "seed": 996100,
+    "num_images": 1
+  },
+  "response_model": "flux1-schnell",
+  "response_seed": 996100,
+  "source_file": "000-castle-isolated-source.png",
+  "map_object_index": 178,
+  "status": "unreviewed HD source; not integrated"
+}

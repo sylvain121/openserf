@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-09",
+  "request": {
+    "model": "flux1-schnell",
+    "prompt": "Original hand-painted 2D medieval strategy-game asset: A square wooden strategy-game button with a large simple bar chart symbol: exactly three thick vertical golden bars, left short, middle medium, right tall. No text. Clear simple silhouette, restrained detail, matte gouache shading and warm upper-left light. Entire subject centered against flat uniform pure magenta #FF00FF. No scenery, floor, pedestal, ground, extra object, cast shadow, border, letters or text. Original design, do not use or imitate existing game artwork.",
+    "width": 1024,
+    "height": 1024,
+    "steps": 4,
+    "guidance": 0.0,
+    "seed": 993003,
+    "num_images": 1
+  },
+  "response_model": "flux1-schnell",
+  "response_seed": 993003,
+  "source_file": "003-statistics-button-source.png",
+  "potential_family": "panel_button",
+  "potential_indices": [
+    11,
+    12,
+    20
+  ],
+  "status": "unreviewed retry; not integrated"
+}

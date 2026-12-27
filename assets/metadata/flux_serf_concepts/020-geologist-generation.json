@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-09",
+  "request": {
+    "model": "flux1-schnell",
+    "prompt": "One original full-body medieval game character concept: a geologist wearing a tan field tunic and a simple cap. Adult with friendly simple proportions, rounded readable head and short sturdy body, neutral standing pose with empty hands, seen from an elevated front-left three-quarter angle. The entire character from head to feet is visible. Matte hand-painted 2D gouache strategy-game art, restrained colors and detail, warm upper-left light, clear silhouette. Single character centered on a flat pure magenta #FF00FF background. No floor, pedestal, ground, scenery, furniture, extra characters, props, cast shadow, border, letters or text. Original design; do not use or imitate any existing game artwork.",
+    "width": 1024,
+    "height": 1024,
+    "steps": 4,
+    "guidance": 0.0,
+    "seed": 950020,
+    "num_images": 1
+  },
+  "response_model": "flux1-schnell",
+  "response_seed": 950020,
+  "source_file": "020-geologist-source.png",
+  "serf_type": 20,
+  "status": "unreviewed concept, not a head/torso animation sprite"
+}

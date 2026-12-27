@@ -1,0 +1,199 @@
+{
+  "status": "experimental; tile seams, clipping and animation untested in game",
+  "source": "../005-water-wave-source.png",
+  "method": "magenta key; alpha 45%; periodic horizontal offset of the same art, Lanczos downsampling",
+  "frames": [
+    {
+      "index": 0,
+      "native_size": [
+        48,
+        19
+      ],
+      "hd_size": [
+        768,
+        304
+      ],
+      "offset_hd_px": 0
+    },
+    {
+      "index": 1,
+      "native_size": [
+        48,
+        19
+      ],
+      "hd_size": [
+        768,
+        304
+      ],
+      "offset_hd_px": 48
+    },
+    {
+      "index": 2,
+      "native_size": [
+        48,
+        19
+      ],
+      "hd_size": [
+        768,
+        304
+      ],
+      "offset_hd_px": 96
+    },
+    {
+      "index": 3,
+      "native_size": [
+        48,
+        19
+      ],
+      "hd_size": [
+        768,
+        304
+      ],
+      "offset_hd_px": 144
+    },
+    {
+      "index": 4,
+      "native_size": [
+        48,
+        19
+      ],
+      "hd_size": [
+        768,
+        304
+      ],
+      "offset_hd_px": 192
+    },
+    {
+      "index": 5,
+      "native_size": [
+        48,
+        19
+      ],
+      "hd_size": [
+        768,
+        304
+      ],
+      "offset_hd_px": 240
+    },
+    {
+      "index": 6,
+      "native_size": [
+        48,
+        19
+      ],
+      "hd_size": [
+        768,
+        304
+      ],
+      "offset_hd_px": 288
+    },
+    {
+      "index": 7,
+      "native_size": [
+        48,
+        19
+      ],
+      "hd_size": [
+        768,
+        304
+      ],
+      "offset_hd_px": 336
+    },
+    {
+      "index": 8,
+      "native_size": [
+        48,
+        19
+      ],
+      "hd_size": [
+        768,
+        304
+      ],
+      "offset_hd_px": 384
+    },
+    {
+      "index": 9,
+      "native_size": [
+        48,
+        19
+      ],
+      "hd_size": [
+        768,
+        304
+      ],
+      "offset_hd_px": 432
+    },
+    {
+      "index": 10,
+      "native_size": [
+        48,
+        19
+      ],
+      "hd_size": [
+        768,
+        304
+      ],
+      "offset_hd_px": 480
+    },
+    {
+      "index": 11,
+      "native_size": [
+        48,
+        19
+      ],
+      "hd_size": [
+        768,
+        304
+      ],
+      "offset_hd_px": 528
+    },
+    {
+      "index": 12,
+      "native_size": [
+        48,
+        19
+      ],
+      "hd_size": [
+        768,
+        304
+      ],
+      "offset_hd_px": 576
+    },
+    {
+      "index": 13,
+      "native_size": [
+        48,
+        19
+      ],
+      "hd_size": [
+        768,
+        304
+      ],
+      "offset_hd_px": 624
+    },
+    {
+      "index": 14,
+      "native_size": [
+        48,
+        19
+      ],
+      "hd_size": [
+        768,
+        304
+      ],
+      "offset_hd_px": 672
+    },
+    {
+      "index": 15,
+      "native_size": [
+        48,
+        19
+      ],
+      "hd_size": [
+        768,
+        304
+      ],
+      "offset_hd_px": 720
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "date_utc": "2026-12-10T05:55:26.483671+00:00",
+  "request": {
+    "model": "flux1-schnell",
+    "prompt": "One original 2D medieval castle icon on a perfectly flat pure magenta background. Only the architecture is visible: a cream stone central square tower, two small circular corner towers, battlements and a closed wooden arched gate, with small muted terracotta roofs. Three-quarter elevated front view, hand-painted illustration, centered, fully visible. The building is floating in empty magenta space, without any ground or base beneath it, no platform, no hill, no foliage, no props, no cast shadow, no writing or frame. No reference to existing game artwork.",
+    "width": 1024,
+    "height": 1024,
+    "steps": 4,
+    "guidance": 0.0,
+    "seed": 996102,
+    "num_images": 1
+  },
+  "response_model": "flux1-schnell",
+  "response_seed": 996102,
+  "source_file": "002-castle-isolated-source.png",
+  "map_object_index": 178,
+  "status": "unreviewed HD source; not integrated"
+}

@@ -1,0 +1,254 @@
+{
+  "status": "experimental tree phases pending visual/in-game review; platform removal approximate",
+  "method": "magenta threshold, manual grass/root crop; fixed bottom and per-row sine displacement; constant family bounds and Lanczos fit; native bottom three rows copied from phase 0 to prevent resampling jitter",
+  "families": [
+    {
+      "source": "../000-broadleaf-source.png",
+      "indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "ground_y": 910,
+      "root_polygon": [
+        [
+          360,
+          909
+        ],
+        [
+          675,
+          909
+        ],
+        [
+          680,
+          945
+        ],
+        [
+          625,
+          954
+        ],
+        [
+          600,
+          954
+        ],
+        [
+          570,
+          956
+        ],
+        [
+          500,
+          954
+        ],
+        [
+          440,
+          952
+        ],
+        [
+          380,
+          951
+        ],
+        [
+          360,
+          947
+        ]
+      ],
+      "union_bbox": [
+        86,
+        91,
+        951,
+        957
+      ],
+      "native_size": [
+        32,
+        30
+      ],
+      "content_size": [
+        30,
+        30
+      ]
+    },
+    {
+      "source": "../001-conifer-source.png",
+      "indices": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "ground_y": 850,
+      "root_polygon": [
+        [
+          370,
+          849
+        ],
+        [
+          620,
+          849
+        ],
+        [
+          640,
+          871
+        ],
+        [
+          605,
+          880
+        ],
+        [
+          560,
+          883
+        ],
+        [
+          510,
+          882
+        ],
+        [
+          460,
+          881
+        ],
+        [
+          410,
+          880
+        ],
+        [
+          380,
+          873
+        ]
+      ],
+      "union_bbox": [
+        233,
+        170,
+        814,
+        884
+      ],
+      "native_size": [
+        16,
+        32
+      ],
+      "content_size": [
+        16,
+        20
+      ]
+    },
+    {
+      "source": "../002-palm-source.png",
+      "indices": [
+        16,
+        17,
+        18,
+        19
+      ],
+      "ground_y": 900,
+      "root_polygon": [
+        [
+          470,
+          899
+        ],
+        [
+          601,
+          899
+        ],
+        [
+          610,
+          916
+        ],
+        [
+          590,
+          930
+        ],
+        [
+          552,
+          933
+        ],
+        [
+          515,
+          930
+        ],
+        [
+          477,
+          923
+        ]
+      ],
+      "union_bbox": [
+        187,
+        152,
+        866,
+        934
+      ],
+      "native_size": [
+        32,
+        30
+      ],
+      "content_size": [
+        26,
+        30
+      ]
+    },
+    {
+      "source": "../003-water-tree-source.png",
+      "indices": [
+        20,
+        21,
+        22,
+        23
+      ],
+      "ground_y": 682,
+      "root_polygon": [
+        [
+          478,
+          681
+        ],
+        [
+          533,
+          681
+        ],
+        [
+          579,
+          715
+        ],
+        [
+          581,
+          723
+        ],
+        [
+          540,
+          729
+        ],
+        [
+          512,
+          736
+        ],
+        [
+          479,
+          725
+        ],
+        [
+          447,
+          721
+        ]
+      ],
+      "union_bbox": [
+        338,
+        172,
+        684,
+        737
+      ],
+      "native_size": [
+        32,
+        21
+      ],
+      "content_size": [
+        13,
+        21
+      ]
+    }
+  ]
+}

@@ -1,0 +1,664 @@
+/*
+ * gfx.cc - General graphics and data file functions
+ *
+ * Copyright (C) 2013-2019  Jon Lund Steffensen <jonlst@gmail.com>
+ *
+ * This file is part of freeserf.
+ *
+ * freeserf is free software: you can redistribute it and/or modify
+ * it under the terms of the GNU General Public License as published by
+ * the Free Software Foundation, either version 3 of the License, or
+ * (at your option) any later version.
+ *
+ * freeserf is distributed in the hope that it will be useful,
+ * but WITHOUT ANY WARRANTY; without even the implied warranty of
+ * MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+ * GNU General Public License for more details.
+ *
+ * You should have received a copy of the GNU General Public License
+ * along with freeserf.  If not, see <http://www.gnu.org/licenses/>.
+ */
+
+#include "src/gfx.h"
+
+#include <algorithm>
+#include <cmath>
+#include <cstdint>
+#include <cstring>
+#include <utility>
+
+#include "src/log.h"
+#include "src/data.h"
+#include "src/video.h"
+#include "src/scale.h"
+
+const Color Color::black = Color(0x00, 0x00, 0x00);
+const Color Color::white = Color(0xff, 0xff, 0xff);
+const Color Color::green = Color(0x73, 0xb3, 0x43);
+const Color Color::transparent = Color(0x00, 0x00, 0x00, 0x00);
+
+double
+Color::get_cyan() const {
+  double k = get_key();
+  return (1. - (static_cast<double>(r)/255.) -k ) / (1. - k);
+}
+
+double
+Color::get_magenta() const {
+  double k = get_key();
+  return (1. - (static_cast<double>(g)/255.) -k ) / (1. - k);
+}
+
+double
+Color::get_yellow() const {
+  double k = get_key();
+  return (1. - (static_cast<double>(b)/255.) -k ) / (1. - k);
+}
+
+double
+Color::get_key() const {
+  return 1. - std::max(static_cast<double>(r)/255.,
+                       std::max(static_cast<double>(g)/255.,
+                       static_cast<double>(b)/255.));
+}
+
+ExceptionGFX::ExceptionGFX(const std::string &description)
+  : ExceptionFreeserf(description) {
+}
+
+ExceptionGFX::~ExceptionGFX() {
+}
+
+Image::Image(Video *_video, Data::PSprite sprite) {
+  video = _video;
+  width = static_cast<unsigned int>(sprite->get_width());
+  height = static_cast<unsigned int>(sprite->get_height());
+  display_width = static_cast<unsigned int>(sprite->get_display_width());
+  display_height = static_cast<unsigned int>(sprite->get_display_height());
+  if (display_width == 0) {
+    display_width = width;
+  }
+  if (display_height == 0) {
+    display_height = height;
+  }
+  offset_x = sprite->get_offset_x();
+  offset_y = sprite->get_offset_y();
+  delta_x = sprite->get_delta_x();
+  delta_y = sprite->get_delta_y();
+  video_image = video->create_image(sprite->get_data(), width, height);
+}
+
+Image::~Image() {
+  if (video_image != nullptr) {
+    video->destroy_image(video_image);
+    video_image = nullptr;
+  }
+  video = nullptr;
+}
+
+/* Sprite cache hash table */
+Image::ImageCache Image::image_cache;
+
+void
+Image::cache_image(uint64_t id, Image *image) {
+  image_cache[id] = image;
+}
+
+/* Return a pointer to the sprite pointer associated with id. */
+Image *
+Image::get_cached_image(uint64_t id) {
+  ImageCache::iterator result = image_cache.find(id);
+  if (result == image_cache.end()) {
+    return nullptr;
+  }
+  return result->second;
+}
+
+void
+Image::clear_cache() {
+  while (!image_cache.empty()) {
+    Image *image = image_cache.begin()->second;
+    image_cache.erase(image_cache.begin());
+    delete image;
+  }
+}
+
+Graphics *Graphics::instance = nullptr;
+
+Graphics::Graphics() {
+  if (instance != nullptr) {
+    throw ExceptionGFX("Unable to create second instance.");
+  }
+
+  try {
+    video = &Video::get_instance();
+  } catch (ExceptionVideo &e) {
+    throw ExceptionGFX(e.what());
+  }
+
+  Data &data = Data::get_instance();
+  Data::PSource data_source = data.get_data_source();
+  Data::PSprite sprite = data_source->get_sprite(Data::AssetCursor, 0,
+                                                 {0, 0, 0, 0});
+
+  /* The cursor is an OS-level SDL cursor drawn outside the game render
+     pipeline.  Scale the source sprite to its logical display size so HD
+     cursor sources keep a normal on-screen cursor size; when source and
+     display sizes match, behavior is unchanged. */
+  unsigned int src_w = static_cast<unsigned int>(sprite->get_width());
+  unsigned int src_h = static_cast<unsigned int>(sprite->get_height());
+  unsigned int disp_w =
+      static_cast<unsigned int>(sprite->get_display_width());
+  unsigned int disp_h =
+      static_cast<unsigned int>(sprite->get_display_height());
+  video->set_cursor(sprite->get_data(), src_w, src_h, disp_w, disp_h);
+
+  Graphics::instance = this;
+}
+
+Graphics::~Graphics() {
+  Image::clear_cache();
+}
+
+Graphics &
+Graphics::get_instance() {
+  static Graphics graphics;
+  return graphics;
+}
+
+/* Draw the opaque sprite with data file index of
+   sprite at x, y in dest frame. */
+void
+Frame::draw_sprite(int x, int y, Data::Resource res, unsigned int index) {
+  draw_sprite(x, y, res, index, false, Color::transparent, 1.f);
+}
+
+void
+Frame::draw_sprite(int x, int y, Data::Resource res, unsigned int index,
+                   bool use_off, const Color &color, float progress) {
+  Data::Sprite::Color pc = {color.get_blue(),
+                            color.get_green(),
+                            color.get_red(),
+                            color.get_alpha()};
+  uint64_t id = Data::Sprite::create_id(res, index, 0, 0, pc);
+  Image *image = Image::get_cached_image(id);
+  if (image == nullptr) {
+    Data::PSprite s = data_source->get_sprite(res, index, pc);
+    if (!s) {
+      Log::Warn["graphics"] << "Failed to decode sprite #"
+                            << Data::get_resource_name(res) << ":" << index;
+      return;
+    }
+
+    image = new Image(video, s);
+    Image::cache_image(id, image);
+  }
+
+  if (use_off) {
+    x += image->get_offset_x();
+    y += image->get_offset_y();
+  }
+
+  int disp_w = static_cast<int>(image->get_display_width());
+  int disp_h = static_cast<int>(image->get_display_height());
+  int src_w = static_cast<int>(image->get_source_width());
+  int src_h = static_cast<int>(image->get_source_height());
+  if (disp_w <= 0) {
+    disp_w = src_w;
+  }
+  if (disp_h <= 0) {
+    disp_h = src_h;
+  }
+
+  int y_off = disp_h - static_cast<int>(static_cast<float>(disp_h) * progress);
+  if (y_off < 0) {
+    y_off = 0;
+  }
+  if (y_off > disp_h) {
+    y_off = disp_h;
+  }
+
+  int sy = 0;
+  int sh = src_h;
+  int dy = y + y_off;
+  int dh = disp_h - y_off;
+  if (disp_h == src_h) {
+    /* Preserve legacy integer behavior exactly. */
+    sy = y_off;
+    sh = src_h - y_off;
+  } else if (disp_h > 0) {
+    sy = static_cast<int>((static_cast<int64_t>(src_h) * y_off) / disp_h);
+    if (sy < 0) sy = 0;
+    if (sy > src_h) sy = src_h;
+    sh = src_h - sy;
+  }
+
+  int dx0 = tx(x);
+  int dy0 = ty(dy);
+  int dx1 = tx(x + disp_w);
+  int dy1 = ty(dy + dh);
+  video->draw_image(image->get_video_image(), dx0, dy0, dx1 - dx0, dy1 - dy0,
+                    0, sy, src_w, sh, video_frame);
+}
+
+
+void
+Frame::draw_sprite(int x, int y, Data::Resource res, unsigned int index,
+                   bool use_off) {
+  draw_sprite(x, y, res, index, use_off, Color::transparent, 1.f);
+}
+
+void
+Frame::draw_sprite(int x, int y, Data::Resource res, unsigned int index,
+                   bool use_off, float progress) {
+  draw_sprite(x, y, res, index, use_off, Color::transparent, progress);
+}
+
+void
+Frame::draw_sprite(int x, int y, Data::Resource res, unsigned int index,
+                   bool use_off, const Color &color) {
+  draw_sprite(x, y, res, index, use_off, color, 1.f);
+}
+
+void
+Frame::draw_sprite_relatively(int x, int y, Data::Resource res,
+                              unsigned int index,
+                              Data::Resource relative_to_res,
+                              unsigned int relative_to_index) {
+  Data::PSprite s = data_source->get_sprite(relative_to_res, relative_to_index,
+                                            {0, 0, 0, 0});
+  if (s == nullptr) {
+    Log::Warn["graphics"] << "Failed to decode sprite #"
+                          << Data::get_resource_name(res) << ":" << index;
+    return;
+  }
+
+  x += s->get_delta_x();
+  y += s->get_delta_y();
+
+  draw_sprite(x, y, res, index, true, Color::transparent, 1.f);
+}
+
+/* Draw the masked sprite with given mask and sprite
+   indices at x, y in dest frame. */
+void
+Frame::draw_masked_sprite(int x, int y, Data::Resource mask_res,
+                          unsigned int mask_index, Data::Resource res,
+                          unsigned int index) {
+  uint64_t id = Data::Sprite::create_id(res, index, mask_res, mask_index,
+                                        {0, 0, 0, 0});
+  Image *image = Image::get_cached_image(id);
+  if (image == nullptr) {
+    Data::PSprite s = data_source->get_sprite(res, index, {0, 0, 0, 0});
+    if (!s) {
+      Log::Warn["graphics"] << "Failed to decode sprite #"
+                            << Data::get_resource_name(res) << ":" << index;
+      return;
+    }
+
+    Data::PSprite m = data_source->get_sprite(mask_res, mask_index,
+                                              {0, 0, 0, 0});
+    if (!m) {
+      Log::Warn["graphics"] << "Failed to decode sprite #"
+                            << Data::get_resource_name(mask_res)
+                            << ":" << mask_index;
+      return;
+    }
+
+    Data::PSprite masked = s->get_masked(m);
+    if (!masked) {
+      Log::Warn["graphics"] << "Failed to apply mask #"
+                            << Data::get_resource_name(mask_res)
+                            << ":" << mask_index
+                            << " to sprite #"
+                            << Data::get_resource_name(res) << ":" << index;
+      return;
+    }
+
+    s = std::move(masked);
+
+    image = new Image(video, s);
+    Image::cache_image(id, image);
+  }
+
+  x += image->get_offset_x();
+  y += image->get_offset_y();
+  int disp_w = static_cast<int>(image->get_display_width());
+  int disp_h = static_cast<int>(image->get_display_height());
+  int src_w = static_cast<int>(image->get_source_width());
+  int src_h = static_cast<int>(image->get_source_height());
+  if (disp_w <= 0) disp_w = src_w;
+  if (disp_h <= 0) disp_h = src_h;
+  int dx0 = tx(x);
+  int dy0 = ty(y);
+  int dx1 = tx(x + disp_w);
+  int dy1 = ty(y + disp_h);
+  video->draw_image(image->get_video_image(), dx0, dy0, dx1 - dx0, dy1 - dy0,
+                    0, 0, src_w, src_h, video_frame);
+}
+
+/* Draw the waves sprite with given mask and sprite
+   indices at x, y in dest frame. */
+void
+Frame::draw_waves_sprite(int x, int y, Data::Resource mask_res,
+                         unsigned int mask_index, Data::Resource res,
+                         unsigned int index) {
+  uint64_t id = Data::Sprite::create_id(res, index, mask_res, mask_index,
+                                        {0, 0, 0, 0});
+  Image *image = Image::get_cached_image(id);
+  if (image == nullptr) {
+    Data::PSprite s = data_source->get_sprite(res, index, {0, 0, 0, 0});
+    if (!s) {
+      Log::Warn["graphics"] << "Failed to decode sprite #"
+                            << Data::get_resource_name(res) << ":" << index;
+      return;
+    }
+
+    if (mask_res > 0) {
+      Data::PSprite m = data_source->get_sprite(mask_res, mask_index,
+                                                {0, 0, 0, 0});
+      if (!m) {
+        Log::Warn["graphics"] << "Failed to decode sprite #"
+                              << Data::get_resource_name(mask_res)
+                              << ":" << mask_index;
+        return;
+      }
+
+      Data::PSprite masked = s->get_masked(m);
+      if (!masked) {
+        Log::Warn["graphics"] << "Failed to apply mask #"
+                              << Data::get_resource_name(mask_res)
+                              << ":" << mask_index
+                              << " to sprite #"
+                              << Data::get_resource_name(res) << ":" << index;
+        return;
+      }
+
+      s = std::move(masked);
+    }
+
+    image = new Image(video, s);
+    Image::cache_image(id, image);
+  }
+
+  x += image->get_offset_x();
+  y += image->get_offset_y();
+  int disp_w = static_cast<int>(image->get_display_width());
+  int disp_h = static_cast<int>(image->get_display_height());
+  int src_w = static_cast<int>(image->get_source_width());
+  int src_h = static_cast<int>(image->get_source_height());
+  if (disp_w <= 0) disp_w = src_w;
+  if (disp_h <= 0) disp_h = src_h;
+  int dx0 = tx(x);
+  int dy0 = ty(y);
+  int dx1 = tx(x + disp_w);
+  int dy1 = ty(y + disp_h);
+  video->draw_image(image->get_video_image(), dx0, dy0, dx1 - dx0, dy1 - dy0,
+                    0, 0, src_w, src_h, video_frame);
+}
+
+/* Draw a character at x, y in the dest frame. */
+void
+Frame::draw_char_sprite(int x, int y, unsigned char c, const Color &color,
+                        const Color &shadow) {
+  static const int sprite_offset_from_ascii[] = {
+    -1, -1, -1, -1, -1, -1, -1, -1,
+    -1, -1, -1, -1, -1, -1, -1, -1,
+    -1, -1, -1, -1, -1, -1, -1, -1,
+    -1, -1, -1, -1, -1, -1, -1, -1,
+    -1, -1, -1, -1, -1, 43, -1, -1,
+    -1, -1, -1, -1, -1, 40, 39, -1,
+    29, 30, 31, 32, 33, 34, 35, 36,
+    37, 38, 41, -1, -1, -1, -1, 42,
+    -1,  0,  1,  2,  3,  4,  5,  6,
+     7,  8,  9, 10, 11, 12, 13, 14,
+    15, 16, 17, 18, 19, 20, 21, 22,
+    23, 24, 25, -1, -1, -1, -1, -1,
+    -1,  0,  1,  2,  3,  4,  5,  6,
+     7,  8,  9, 10, 11, 12, 13, 14,
+    15, 16, 17, 18, 19, 20, 21, 22,
+    23, 24, 25, -1, -1, -1, -1, -1,
+
+    -1, -1, -1, -1, -1, -1, -1, -1,
+    -1, -1, -1, -1, -1, -1, -1, -1,
+    -1, -1, -1, -1, -1, -1, -1, -1,
+    -1, -1, -1, -1, -1, -1, -1, -1,
+    -1, -1, -1, -1, -1, -1, -1, -1,
+    -1, -1, -1, -1, -1, -1, -1, -1,
+    -1, -1, -1, -1, -1, -1, -1, -1,
+    -1, -1, -1, -1, -1, -1, -1, -1,
+    -1, -1, -1, -1, -1, -1, -1, -1,
+    -1, -1, -1, -1, -1, -1, -1, -1,
+    -1, -1, -1, -1, -1, -1, -1, -1,
+    -1, -1, -1, -1, -1, -1, -1, -1,
+    -1, -1, -1, -1, -1, -1, -1, -1,
+    -1, -1, -1, -1, -1, -1, -1, -1,
+    -1, -1, -1, -1, -1, -1, -1, -1,
+    -1, -1, -1, -1, -1, -1, -1, -1,
+  };
+
+  int s = sprite_offset_from_ascii[c];
+  if (s < 0) return;
+
+  if (shadow != Color::transparent) {
+    draw_sprite(x, y, Data::AssetFontShadow, s, false, shadow);
+  }
+  draw_sprite(x, y, Data::AssetFont, s, false, color);
+}
+
+/* Draw the string str at x, y in the dest frame. */
+void
+Frame::draw_string(int x, int y, const std::string &str, const Color &color,
+                   const Color &shadow) {
+  int cx = x;
+  const int char_w = 8 * get_data_scale();
+  const int char_h = 8 * get_data_scale();
+
+  for (char c : str) {
+    if (c == '\t') {
+      cx += char_w * 2;
+    } else if (c == '\n') {
+      y += char_h;
+      cx = x;
+    } else {
+      draw_char_sprite(cx, y, c, color, shadow);
+      cx += char_w;
+    }
+  }
+}
+
+/* Draw the number n at x, y in the dest frame. */
+void
+Frame::draw_number(int x, int y, int value, const Color &color,
+                   const Color &shadow) {
+  const int char_w = 8 * get_data_scale();
+
+  if (value < 0) {
+    draw_char_sprite(x, y, '-', color, shadow);
+    x += char_w;
+    value *= -1;
+  }
+
+  if (value == 0) {
+    draw_char_sprite(x, y, '0', color, shadow);
+    return;
+  }
+
+  int digits = 0;
+  for (int i = value; i > 0; i /= 10) digits += 1;
+
+  for (int i = digits-1; i >= 0; i--) {
+    draw_char_sprite(x+char_w*i, y, '0'+(value % 10), color, shadow);
+    value /= 10;
+  }
+}
+
+/* Draw a rectangle with color at x, y in the dest frame. */
+void
+Frame::draw_rect(int x, int y, int width, int height, const Color &color) {
+  Video::Color c = { color.get_red(),
+                     color.get_green(),
+                     color.get_blue(),
+                     color.get_alpha() };
+  int x0 = tx(x);
+  int y0 = ty(y);
+  int x1 = tx(x + width);
+  int y1 = ty(y + height);
+  video->draw_rect(x0, y0, x1 - x0, y1 - y0, c, video_frame);
+}
+
+/* Draw a rectangle with color at x, y in the dest frame. */
+void
+Frame::fill_rect(int x, int y, int width, int height, const Color &color) {
+  Video::Color c = { color.get_red(),
+                     color.get_green(),
+                     color.get_blue(),
+                     color.get_alpha() };
+  int x0 = tx(x);
+  int y0 = ty(y);
+  int x1 = tx(x + width);
+  int y1 = ty(y + height);
+  video->fill_rect(x0, y0, x1 - x0, y1 - y0, c, video_frame);
+}
+
+/* Initialize new graphics frame. If dest is NULL a new
+   backing surface is created, otherwise the same surface
+   as dest is used. */
+Frame::Frame(Video *video_, unsigned int width, unsigned int height) {
+  video = video_;
+  video_frame = video->create_frame(width, height);
+  owner = true;
+  data_source = Data::get_instance().get_data_source();
+  transform_scale_x = 1.f;
+  transform_scale_y = 1.f;
+  transform_origin_x = 0;
+  transform_origin_y = 0;
+}
+
+Frame::Frame(Video *video_, Video::Frame *video_frame_) {
+  video = video_;
+  video_frame = video_frame_;
+  owner = false;
+  data_source = Data::get_instance().get_data_source();
+  transform_scale_x = 1.f;
+  transform_scale_y = 1.f;
+  transform_origin_x = 0;
+  transform_origin_y = 0;
+}
+
+void
+Frame::set_view_transform(float scale_x, float scale_y,
+                          int origin_x, int origin_y) {
+  transform_scale_x = scale_x;
+  transform_scale_y = scale_y;
+  transform_origin_x = origin_x;
+  transform_origin_y = origin_y;
+}
+
+int
+Frame::tx(int x) const {
+  return static_cast<int>(floorf(static_cast<float>(transform_origin_x) +
+                                 static_cast<float>(x) * transform_scale_x +
+                                 0.5f));
+}
+
+int
+Frame::ty(int y) const {
+  return static_cast<int>(floorf(static_cast<float>(transform_origin_y) +
+                                 static_cast<float>(y) * transform_scale_y +
+                                 0.5f));
+}
+
+/* Deinitialize frame and backing surface. */
+Frame::~Frame() {
+  if (owner) {
+    video->destroy_frame(video_frame);
+  }
+  video_frame = nullptr;
+}
+
+/* Draw source frame from rectangle at sx, sy with given
+   width and height, to destination frame at dx, dy. */
+void
+Frame::draw_frame(int dx, int dy, int sx, int sy, Frame *src, int w, int h) {
+  int dx0 = tx(dx);
+  int dy0 = ty(dy);
+  int dx1 = tx(dx + w);
+  int dy1 = ty(dy + h);
+  /* Dest is transformed; source stays in texture pixels. */
+  video->draw_frame_scaled(dx0, dy0, dx1 - dx0, dy1 - dy0, video_frame,
+                           sx, sy, w, h, src->video_frame);
+}
+
+void
+Frame::draw_frame_scaled(int dx, int dy, int dw, int dh,
+                         int sx, int sy, int sw, int sh, Frame *src) {
+  int dx0 = tx(dx);
+  int dy0 = ty(dy);
+  int dx1 = tx(dx + dw);
+  int dy1 = ty(dy + dh);
+  video->draw_frame_scaled(dx0, dy0, dx1 - dx0, dy1 - dy0, video_frame,
+                           sx, sy, sw, sh, src->video_frame);
+}
+
+void
+Frame::draw_line(int x, int y, int x1, int y1, const Color &color) {
+  Video::Color c = {color.get_red(),
+                    color.get_green(),
+                    color.get_blue(),
+                    color.get_alpha()};
+  video->draw_line(tx(x), ty(y), tx(x1), ty(y1), c, video_frame);
+}
+
+Frame *
+Graphics::create_frame(unsigned int width, unsigned int height) {
+  return new Frame(video, width, height);
+}
+
+/* Enable or disable fullscreen mode */
+void
+Graphics::set_fullscreen(bool enable) {
+  video->set_fullscreen(enable);
+}
+
+/* Check whether fullscreen mode is enabled */
+bool
+Graphics::is_fullscreen() {
+  return video->is_fullscreen();
+}
+
+Frame *
+Graphics::get_screen_frame() {
+  return new Frame(video, video->get_screen_frame());
+}
+
+void
+Graphics::set_resolution(unsigned int width, unsigned int height,
+                         bool fullscreen) {
+  video->set_resolution(width, height, fullscreen);
+}
+
+void
+Graphics::get_resolution(unsigned int *width, unsigned int *height) {
+  video->get_resolution(width, height);
+}
+
+void
+Graphics::swap_buffers() {
+  video->swap_buffers();
+}
+
+float
+Graphics::get_zoom_factor() {
+  return video->get_zoom_factor();
+}
+
+bool
+Graphics::set_zoom_factor(float factor) {
+  return video->set_zoom_factor(factor);
+}
+
+void
+Graphics::get_screen_factor(float *fx, float *fy) {
+  video->get_screen_factor(fx, fy);
+}

@@ -1,0 +1,22 @@
+{
+  "status": "unvalidated prototype; not integrated",
+  "family": "panel_button",
+  "index": 15,
+  "source": "ui_destroy_road_retry_v1/015-destroy-road-source.png",
+  "source_sha256": "d0aa079dc8406b765ac5fbb605f7ea8fa4da25027e9e92a79ff26c00e5657652",
+  "generation_record": "ui_destroy_road_retry_v1/015-destroy-road-generation.json",
+  "method": "two-stage Lanczos 768x768 to 256x256 to native 32x32",
+  "native_size": [
+    32,
+    32
+  ],
+  "offset_x": 0,
+  "offset_y": 0,
+  "delta_x": 1,
+  "delta_y": 0,
+  "preview_sources": [
+    "ui_button_set_v1/candidates",
+    "ui_missing_buttons_v1/candidates"
+  ],
+  "caveats": "red X communicates removal but frame differs from approved set; actual gameplay legibility and state require review"
+}

@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-09",
+  "request": {
+    "model": "flux1-schnell",
+    "prompt": "Original 2D strategy-game animation sprite sheet: exactly eight full-body frames of THE SAME human medieval worker walking, facing directly right in profile. Arrange in a strict 4-column by 2-row grid of equal cells, one whole worker centered in each cell. The worker has a round friendly face, short brown hair, a simple green tunic, brown belt, beige trousers and brown boots; no hat and empty hands. Head size, identity, clothing, scale and position remain identical across frames; only arms and legs move through a natural continuous eight-step loop. Matte hand-painted 2D gouache, consistent elevated three-quarter camera and warm upper-left light. Flat uniform pure magenta #FF00FF background in every cell, generous gaps, no ground, cast shadow, objects, grid lines, border, letters or text. Original design, do not use or imitate existing game artwork.",
+    "width": 1024,
+    "height": 1024,
+    "steps": 4,
+    "guidance": 0.0,
+    "seed": 994002,
+    "num_images": 1
+  },
+  "response_model": "flux1-schnell",
+  "response_seed": 994002,
+  "source_file": "002-worker-walk-right-source.png",
+  "direction": "right",
+  "status": "unreviewed sheet concept; no frame mapping or integration"
+}

@@ -1,0 +1,42 @@
+{
+  "status": "unvalidated cutout and scaling studies, not integrated",
+  "caveats": "cross cutout is approximate; saplings are miniaturized mature trees; anchor and shadow need visual testing",
+  "candidates": [
+    {
+      "index": 74,
+      "name": "cross",
+      "source": "flux_environment/074-cross-source.png",
+      "method": "manual polygon and magenta key",
+      "native_size": [
+        16,
+        16
+      ],
+      "offset_x": -8,
+      "offset_y": -14
+    },
+    {
+      "index": 95,
+      "name": "young-pine",
+      "source": "flux_tree_concepts/animation_candidates/008-hd.png",
+      "method": "scaled mature conifer cutout, not a separately designed sapling",
+      "native_size": [
+        16,
+        10
+      ],
+      "offset_x": -8,
+      "offset_y": -9
+    },
+    {
+      "index": 96,
+      "name": "young-tree",
+      "source": "flux_tree_concepts/animation_candidates/000-hd.png",
+      "method": "scaled mature broadleaf cutout, not a separately designed sapling",
+      "native_size": [
+        16,
+        10
+      ],
+      "offset_x": -8,
+      "offset_y": -9
+    }
+  ]
+}

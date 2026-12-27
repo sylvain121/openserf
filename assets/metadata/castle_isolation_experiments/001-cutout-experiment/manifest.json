@@ -1,0 +1,26 @@
+{
+  "status": "unvalidated cutout and native feasibility experiment, not integrated",
+  "source": "../001-castle-isolated-source.png",
+  "source_generation": "../001-castle-isolated-generation.json",
+  "method": "flood-fill connected magenta and near-white background; preserve aspect ratio and bottom-center fit",
+  "hd_canvas": [
+    1024,
+    1024
+  ],
+  "foreground_bbox": [
+    156,
+    180,
+    900,
+    858
+  ],
+  "native_canvas": [
+    64,
+    97
+  ],
+  "native_fitted_size": [
+    64,
+    58
+  ],
+  "map_object_index": 178,
+  "caveats": "white rim or holes may remain; silhouette, short height, doorway, anchor and DOS shadow need in-game review"
+}

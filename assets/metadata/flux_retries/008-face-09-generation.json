@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-09",
+  "request": {
+    "model": "flux1-schnell",
+    "prompt": "Original hand-painted 2D medieval strategy-game asset: A head-and-shoulders portrait of a young woman with short brown hair, a deep blue hood and an ivory tunic, facing slightly front-left, friendly natural human face. No pink clothing. Clear simple silhouette, restrained detail, matte gouache shading and warm upper-left light. Entire subject centered against flat uniform pure magenta #FF00FF. No scenery, floor, pedestal, ground, extra object, cast shadow, border, letters or text. Original design, do not use or imitate existing game artwork.",
+    "width": 768,
+    "height": 1536,
+    "steps": 4,
+    "guidance": 0.0,
+    "seed": 993008,
+    "num_images": 1
+  },
+  "response_model": "flux1-schnell",
+  "response_seed": 993008,
+  "source_file": "008-face-09-source.png",
+  "potential_family": "icon",
+  "potential_indices": [
+    276
+  ],
+  "status": "unreviewed retry; not integrated"
+}

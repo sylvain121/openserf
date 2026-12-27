@@ -1,0 +1,17 @@
+{
+  "status": "unvalidated original procedural candidate; not integrated",
+  "index": 281,
+  "family": "icon",
+  "meaning": "no player face",
+  "method": "original vector-like shapes drawn with Pillow; transparent background",
+  "mapping_source": "PopupBox::get_player_face_sprite in src/popup.cc",
+  "hd_size": [
+    1024,
+    2048
+  ],
+  "native_size": [
+    32,
+    64
+  ],
+  "caveats": "appearance and readability over player-color backgrounds need in-game review"
+}

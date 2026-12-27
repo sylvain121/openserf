@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-09",
+  "request": {
+    "model": "flux1-schnell",
+    "prompt": "One original isolated medieval building for a hand-painted 2D isometric strategy game: a timber-and-plaster medieval farmhouse with a large thatched roof. Elevated three-quarter view from the front-left, compact readable silhouette, stone and wood textures, subdued natural colors, warm upper-left light. Only the building itself, centered and fully visible. Absolutely no platform, pedestal, ground tile, terrain, floor, grass, trees, people, furniture, labels, frame or cast shadow. The bottom of the building meets the flat uniform pure magenta #FF00FF background directly. Original artwork, do not use or imitate any existing game artwork.",
+    "width": 1024,
+    "height": 1024,
+    "steps": 4,
+    "guidance": 0.0,
+    "seed": 930012,
+    "num_images": 1
+  },
+  "response_model": "flux1-schnell",
+  "response_seed": 930012,
+  "source_file": "154-farm-source.png",
+  "building_type": 12,
+  "map_object_index": 154,
+  "status": "unreviewed HD source; not integrated"
+}

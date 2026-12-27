@@ -1,0 +1,202 @@
+{
+  "status": "unreviewed prototypes; not integrated",
+  "method": "Lanczos reduction; inactive darkened/desaturated; starred gold star overlay",
+  "excluded": [
+    11,
+    12,
+    15,
+    20
+  ],
+  "excluded_reason": "statistics and destroy-road concepts failed visual review",
+  "candidates": [
+    {
+      "index": 0,
+      "source": "panel_button-003-small-building-source.png",
+      "state": "inactive",
+      "size": [
+        32,
+        32
+      ]
+    },
+    {
+      "index": 1,
+      "source": "panel_button-001-flag-source.png",
+      "state": "normal",
+      "size": [
+        32,
+        32
+      ]
+    },
+    {
+      "index": 2,
+      "source": "panel_button-002-mine-source.png",
+      "state": "normal",
+      "size": [
+        32,
+        32
+      ]
+    },
+    {
+      "index": 3,
+      "source": "panel_button-003-small-building-source.png",
+      "state": "normal",
+      "size": [
+        32,
+        32
+      ]
+    },
+    {
+      "index": 4,
+      "source": "panel_button-004-large-building-source.png",
+      "state": "normal",
+      "size": [
+        32,
+        32
+      ]
+    },
+    {
+      "index": 5,
+      "source": "panel_button-005-castle-source.png",
+      "state": "normal",
+      "size": [
+        32,
+        32
+      ]
+    },
+    {
+      "index": 6,
+      "source": "panel_button-006-destroy-source.png",
+      "state": "normal",
+      "size": [
+        32,
+        32
+      ]
+    },
+    {
+      "index": 7,
+      "source": "panel_button-006-destroy-source.png",
+      "state": "inactive",
+      "size": [
+        32,
+        32
+      ]
+    },
+    {
+      "index": 8,
+      "source": "panel_button-008-build-road-source.png",
+      "state": "normal",
+      "size": [
+        32,
+        32
+      ]
+    },
+    {
+      "index": 9,
+      "source": "panel_button-010-map-source.png",
+      "state": "inactive",
+      "size": [
+        32,
+        32
+      ]
+    },
+    {
+      "index": 10,
+      "source": "panel_button-010-map-source.png",
+      "state": "normal",
+      "size": [
+        32,
+        32
+      ]
+    },
+    {
+      "index": 13,
+      "source": "panel_button-014-settings-source.png",
+      "state": "inactive",
+      "size": [
+        32,
+        32
+      ]
+    },
+    {
+      "index": 14,
+      "source": "panel_button-014-settings-source.png",
+      "state": "normal",
+      "size": [
+        32,
+        32
+      ]
+    },
+    {
+      "index": 16,
+      "source": "panel_button-016-ground-analysis-source.png",
+      "state": "normal",
+      "size": [
+        32,
+        32
+      ]
+    },
+    {
+      "index": 17,
+      "source": "panel_button-003-small-building-source.png",
+      "state": "starred",
+      "size": [
+        32,
+        32
+      ]
+    },
+    {
+      "index": 18,
+      "source": "panel_button-004-large-building-source.png",
+      "state": "starred",
+      "size": [
+        32,
+        32
+      ]
+    },
+    {
+      "index": 19,
+      "source": "panel_button-010-map-source.png",
+      "state": "starred",
+      "size": [
+        32,
+        32
+      ]
+    },
+    {
+      "index": 21,
+      "source": "panel_button-014-settings-source.png",
+      "state": "starred",
+      "size": [
+        32,
+        32
+      ]
+    },
+    {
+      "index": 22,
+      "source": "panel_button-016-ground-analysis-source.png",
+      "state": "starred",
+      "size": [
+        32,
+        32
+      ]
+    },
+    {
+      "index": 23,
+      "source": "panel_button-002-mine-source.png",
+      "state": "starred",
+      "size": [
+        32,
+        32
+      ]
+    },
+    {
+      "index": 24,
+      "source": "panel_button-008-build-road-source.png",
+      "state": "starred",
+      "size": [
+        32,
+        32
+      ]
+    }
+  ]
+}

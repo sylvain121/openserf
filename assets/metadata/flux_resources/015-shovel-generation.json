@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-09",
+  "request": {
+    "model": "flux1-schnell",
+    "prompt": "Create one original isolated inventory icon for a hand-painted medieval strategy game: one small steel spade shovel with a wooden handle. Elevated three-quarter view, clear simple silhouette, restrained detail, matte gouache painting, natural colors, warm upper-left lighting. A single object centered in the image. No scenery, no floor, no ground, no pedestal, no frame, no lettering, no cast shadow, no other objects. Flat uniform pure magenta #FF00FF background for later removal. Original artwork; do not use or imitate existing game artwork.",
+    "width": 1024,
+    "height": 1024,
+    "steps": 4,
+    "guidance": 0.0,
+    "seed": 920015,
+    "num_images": 1
+  },
+  "response_model": "flux1-schnell",
+  "response_seed": 920015,
+  "source_file": "015-shovel-source.png",
+  "game_object_index": 15,
+  "status": "unreviewed HD source; not integrated"
+}

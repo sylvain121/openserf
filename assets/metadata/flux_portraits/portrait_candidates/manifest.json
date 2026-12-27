@@ -1,0 +1,209 @@
+{
+  "status": "unreviewed prototypes, not integrated",
+  "method": "threshold magenta/red background; full 1:2 canvas directly downsampled with Lanczos",
+  "excluded_indices": [
+    269,
+    276
+  ],
+  "excluded_reason": "non-magenta background or potentially background-colored clothing",
+  "candidates": [
+    {
+      "index": 268,
+      "source": "../268-face-01-source.png",
+      "hd_size": [
+        768,
+        1536
+      ],
+      "native_size": [
+        32,
+        64
+      ],
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 270,
+      "source": "../270-face-03-source.png",
+      "hd_size": [
+        768,
+        1536
+      ],
+      "native_size": [
+        32,
+        64
+      ],
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 271,
+      "source": "../271-face-04-source.png",
+      "hd_size": [
+        768,
+        1536
+      ],
+      "native_size": [
+        32,
+        64
+      ],
+      "corner_alpha": [
+        0,
+        0,
+        255,
+        0
+      ]
+    },
+    {
+      "index": 272,
+      "source": "../272-face-05-source.png",
+      "hd_size": [
+        768,
+        1536
+      ],
+      "native_size": [
+        32,
+        64
+      ],
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 273,
+      "source": "../273-face-06-source.png",
+      "hd_size": [
+        768,
+        1536
+      ],
+      "native_size": [
+        32,
+        64
+      ],
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 274,
+      "source": "../274-face-07-source.png",
+      "hd_size": [
+        768,
+        1536
+      ],
+      "native_size": [
+        32,
+        64
+      ],
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        255
+      ]
+    },
+    {
+      "index": 275,
+      "source": "../275-face-08-source.png",
+      "hd_size": [
+        768,
+        1536
+      ],
+      "native_size": [
+        32,
+        64
+      ],
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 277,
+      "source": "../277-face-10-source.png",
+      "hd_size": [
+        768,
+        1536
+      ],
+      "native_size": [
+        32,
+        64
+      ],
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 278,
+      "source": "../278-face-11-source.png",
+      "hd_size": [
+        768,
+        1536
+      ],
+      "native_size": [
+        32,
+        64
+      ],
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 279,
+      "source": "../279-face-12-source.png",
+      "hd_size": [
+        768,
+        1536
+      ],
+      "native_size": [
+        32,
+        64
+      ],
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 280,
+      "source": "../280-face-13-source.png",
+      "hd_size": [
+        768,
+        1536
+      ],
+      "native_size": [
+        32,
+        64
+      ],
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ]
+}

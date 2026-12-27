@@ -1,0 +1,150 @@
+{
+  "status": "procedural sign variants for review; not integrated",
+  "method": "polygon cutout of Flux blank sign, geometric mineral-colored marker, Lanczos fit",
+  "polygon": [
+    [
+      480,
+      305
+    ],
+    [
+      549,
+      305
+    ],
+    [
+      548,
+      359
+    ],
+    [
+      682,
+      354
+    ],
+    [
+      684,
+      617
+    ],
+    [
+      548,
+      616
+    ],
+    [
+      548,
+      816
+    ],
+    [
+      485,
+      816
+    ],
+    [
+      485,
+      616
+    ],
+    [
+      351,
+      619
+    ],
+    [
+      346,
+      446
+    ],
+    [
+      340,
+      364
+    ],
+    [
+      480,
+      360
+    ]
+  ],
+  "candidates": [
+    {
+      "index": 104,
+      "kind": "gold",
+      "size": [
+        16,
+        9
+      ],
+      "source": "../005-empty-sign-source.png",
+      "marker_radius": 72
+    },
+    {
+      "index": 105,
+      "kind": "gold",
+      "size": [
+        16,
+        8
+      ],
+      "source": "../005-empty-sign-source.png",
+      "marker_radius": 47
+    },
+    {
+      "index": 106,
+      "kind": "iron",
+      "size": [
+        16,
+        9
+      ],
+      "source": "../005-empty-sign-source.png",
+      "marker_radius": 72
+    },
+    {
+      "index": 107,
+      "kind": "iron",
+      "size": [
+        16,
+        8
+      ],
+      "source": "../005-empty-sign-source.png",
+      "marker_radius": 47
+    },
+    {
+      "index": 108,
+      "kind": "coal",
+      "size": [
+        16,
+        9
+      ],
+      "source": "../005-empty-sign-source.png",
+      "marker_radius": 72
+    },
+    {
+      "index": 109,
+      "kind": "coal",
+      "size": [
+        16,
+        8
+      ],
+      "source": "../005-empty-sign-source.png",
+      "marker_radius": 47
+    },
+    {
+      "index": 110,
+      "kind": "stone",
+      "size": [
+        16,
+        9
+      ],
+      "source": "../005-empty-sign-source.png",
+      "marker_radius": 72
+    },
+    {
+      "index": 111,
+      "kind": "stone",
+      "size": [
+        16,
+        8
+      ],
+      "source": "../005-empty-sign-source.png",
+      "marker_radius": 47
+    },
+    {
+      "index": 112,
+      "kind": "empty",
+      "size": [
+        16,
+        8
+      ],
+      "source": "../005-empty-sign-source.png",
+      "marker_radius": null
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "date_utc": "2026-12-10T06:20:44.516561+00:00",
+  "request": {
+    "model": "flux1-schnell",
+    "prompt": "One original full-body medieval game character, a friendly knight wearing a steel helmet with a small crest, chainmail and steel breastplate. Sturdy compact proportions, visible face, simple dark boots, empty hands and neutral standing pose. Exactly one person with full head and feet visible. View from slightly above in three-quarter front-left: see the upper surfaces of the helmet and shoulders while keeping face and body readable, not a top-down view. Warm upper-left lighting, restrained hand-painted gouache style, muted steel and natural colors. Center on a flat pure magenta #FF00FF background. No ground, pedestal, floor, cast shadow, other characters, weapons, text or border. Original design, do not imitate existing game art.",
+    "width": 1024,
+    "height": 1024,
+    "steps": 4,
+    "guidance": 0.0,
+    "seed": 998200,
+    "num_images": 1
+  },
+  "response_model": "flux1-schnell",
+  "response_seed": 998200,
+  "source_file": "003-knight-rank-3-source.png",
+  "knight_rank": 3,
+  "serf_type": 25,
+  "status": "unreviewed independent concept, not a split animation or game sprite"
+}

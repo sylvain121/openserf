@@ -1,0 +1,82 @@
+{
+  "status": "unvalidated prototype; not integrated",
+  "source": "flux_buildings/157-weapon-smith-source.png",
+  "source_sha256": "29da744a081da022bc8445700e0a5e4a8ee8b0448609957bd3b25343dd9228e2",
+  "generation_record": "flux_buildings/157-weapon-smith-generation.json",
+  "method": "manual 4x-antialiased polygon and magenta key; aspect-preserving bottom-centered Lanczos fit",
+  "polygon": [
+    [
+      288,
+      215
+    ],
+    [
+      742,
+      215
+    ],
+    [
+      742,
+      450
+    ],
+    [
+      726,
+      460
+    ],
+    [
+      725,
+      615
+    ],
+    [
+      605,
+      668
+    ],
+    [
+      500,
+      716
+    ],
+    [
+      426,
+      737
+    ],
+    [
+      300,
+      645
+    ],
+    [
+      301,
+      452
+    ],
+    [
+      288,
+      442
+    ]
+  ],
+  "magenta_key": "r>100 and r>1.35*g and b>1.20*g",
+  "cutout_bounds": [
+    292,
+    228,
+    737,
+    740
+  ],
+  "cutout_canvas": [
+    1024,
+    1024
+  ],
+  "fitted_hd_canvas": [
+    1024,
+    400
+  ],
+  "fitted_hd_content_size": [
+    348,
+    400
+  ],
+  "native_size": [
+    64,
+    25
+  ],
+  "map_object_index": 157,
+  "offset_x": -32,
+  "offset_y": -21,
+  "delta_x": 1,
+  "delta_y": 0,
+  "caveats": "manual boundary may leave artifacts; stairs and raised base removed; content narrower than slot; doorway, anchor, size, construction overlays and shadow require in-game review"
+}

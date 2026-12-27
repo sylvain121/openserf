@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-09",
+  "request": {
+    "model": "flux1-schnell",
+    "prompt": "One original isolated hand-painted 2D strategy-game tree concept: a single small water-edge tree with a slender trunk and rounded willow-like green canopy. Elevated front-left three-quarter view, complete trunk and canopy, clear simple readable silhouette, natural muted greens and browns, gentle upper-left light, restrained gouache details. Entire tree centered against uniform pure magenta #FF00FF. No people, scenery, pedestal, ground tile, border, letters, text, extra objects or cast shadow. Original artwork, do not use or imitate existing game artwork.",
+    "width": 1024,
+    "height": 1024,
+    "steps": 4,
+    "guidance": 0.0,
+    "seed": 991003,
+    "num_images": 1
+  },
+  "response_model": "flux1-schnell",
+  "response_seed": 991003,
+  "source_file": "003-water-tree-source.png",
+  "potential_map_object_indices": [
+    20,
+    21,
+    22,
+    23
+  ],
+  "status": "unreviewed concept, not a complete animation"
+}

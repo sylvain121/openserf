@@ -1,0 +1,278 @@
+{
+  "status": "procedurally warped effects for review only; not validated or integrated",
+  "method": "isolated source region, magenta color threshold, horizontal sine-wave distortion by row, Lanczos fit with bottom alignment",
+  "candidates": [
+    {
+      "index": 127,
+      "source": "../001-forge-fire-source.png",
+      "native_size": [
+        15,
+        19
+      ],
+      "hd_size": [
+        204,
+        369
+      ],
+      "content_size": [
+        11,
+        19
+      ],
+      "phase": 0
+    },
+    {
+      "index": 128,
+      "source": "../001-forge-fire-source.png",
+      "native_size": [
+        13,
+        18
+      ],
+      "hd_size": [
+        204,
+        369
+      ],
+      "content_size": [
+        10,
+        18
+      ],
+      "phase": 1
+    },
+    {
+      "index": 129,
+      "source": "../001-forge-fire-source.png",
+      "native_size": [
+        11,
+        17
+      ],
+      "hd_size": [
+        204,
+        369
+      ],
+      "content_size": [
+        9,
+        17
+      ],
+      "phase": 2
+    },
+    {
+      "index": 130,
+      "source": "../001-forge-fire-source.png",
+      "native_size": [
+        13,
+        19
+      ],
+      "hd_size": [
+        204,
+        369
+      ],
+      "content_size": [
+        11,
+        19
+      ],
+      "phase": 3
+    },
+    {
+      "index": 131,
+      "source": "../001-forge-fire-source.png",
+      "native_size": [
+        14,
+        20
+      ],
+      "hd_size": [
+        204,
+        369
+      ],
+      "content_size": [
+        11,
+        20
+      ],
+      "phase": 4
+    },
+    {
+      "index": 132,
+      "source": "../001-forge-fire-source.png",
+      "native_size": [
+        13,
+        18
+      ],
+      "hd_size": [
+        204,
+        369
+      ],
+      "content_size": [
+        10,
+        18
+      ],
+      "phase": 5
+    },
+    {
+      "index": 133,
+      "source": "../001-forge-fire-source.png",
+      "native_size": [
+        13,
+        19
+      ],
+      "hd_size": [
+        204,
+        369
+      ],
+      "content_size": [
+        11,
+        19
+      ],
+      "phase": 6
+    },
+    {
+      "index": 134,
+      "source": "../001-forge-fire-source.png",
+      "native_size": [
+        14,
+        18
+      ],
+      "hd_size": [
+        204,
+        369
+      ],
+      "content_size": [
+        10,
+        18
+      ],
+      "phase": 7
+    },
+    {
+      "index": 135,
+      "source": "../002-building-fire-source.png",
+      "native_size": [
+        14,
+        16
+      ],
+      "hd_size": [
+        191,
+        420
+      ],
+      "content_size": [
+        7,
+        16
+      ],
+      "phase": 0
+    },
+    {
+      "index": 136,
+      "source": "../002-building-fire-source.png",
+      "native_size": [
+        15,
+        14
+      ],
+      "hd_size": [
+        191,
+        420
+      ],
+      "content_size": [
+        6,
+        14
+      ],
+      "phase": 1
+    },
+    {
+      "index": 137,
+      "source": "../002-building-fire-source.png",
+      "native_size": [
+        15,
+        15
+      ],
+      "hd_size": [
+        191,
+        420
+      ],
+      "content_size": [
+        7,
+        15
+      ],
+      "phase": 2
+    },
+    {
+      "index": 138,
+      "source": "../002-building-fire-source.png",
+      "native_size": [
+        14,
+        16
+      ],
+      "hd_size": [
+        191,
+        420
+      ],
+      "content_size": [
+        7,
+        16
+      ],
+      "phase": 3
+    },
+    {
+      "index": 139,
+      "source": "../002-building-fire-source.png",
+      "native_size": [
+        14,
+        16
+      ],
+      "hd_size": [
+        191,
+        420
+      ],
+      "content_size": [
+        7,
+        16
+      ],
+      "phase": 4
+    },
+    {
+      "index": 140,
+      "source": "../002-building-fire-source.png",
+      "native_size": [
+        15,
+        14
+      ],
+      "hd_size": [
+        191,
+        420
+      ],
+      "content_size": [
+        6,
+        14
+      ],
+      "phase": 5
+    },
+    {
+      "index": 141,
+      "source": "../002-building-fire-source.png",
+      "native_size": [
+        15,
+        15
+      ],
+      "hd_size": [
+        191,
+        420
+      ],
+      "content_size": [
+        7,
+        15
+      ],
+      "phase": 6
+    },
+    {
+      "index": 142,
+      "source": "../002-building-fire-source.png",
+      "native_size": [
+        14,
+        16
+      ],
+      "hd_size": [
+        191,
+        420
+      ],
+      "content_size": [
+        7,
+        16
+      ],
+      "phase": 7
+    }
+  ]
+}

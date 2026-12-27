@@ -1,0 +1,142 @@
+{
+  "status": "unvalidated geometric animation study, not integrated",
+  "method": "derive standing images from original Flux tree cutouts; rotate around common root and flatten vertically toward map plane",
+  "mapping_source": "Serf::handle_serf_logging_state and Map::ObjectFelledPine0/ObjectFelledTree0",
+  "sources": [
+    "../animation_candidates/008-hd.png",
+    "../animation_candidates/000-hd.png"
+  ],
+  "caveats": "may clip, squash or mismatch tree roots; not 3D rotation, requires timing, anchor, shadow and in-game review",
+  "frames": [
+    {
+      "index": 85,
+      "family": "conifer",
+      "degrees": 15,
+      "native_size": [
+        48,
+        28
+      ],
+      "offset_x": -24,
+      "offset_y": -26,
+      "projection_x": 0.9352952387243698,
+      "projection_y": 0.8576495251936136
+    },
+    {
+      "index": 86,
+      "family": "conifer",
+      "degrees": 50,
+      "native_size": [
+        48,
+        17
+      ],
+      "offset_x": -24,
+      "offset_y": -15,
+      "projection_x": 0.8084888892202555,
+      "projection_y": 0.578675556284562
+    },
+    {
+      "index": 87,
+      "family": "conifer",
+      "degrees": 62,
+      "native_size": [
+        48,
+        17
+      ],
+      "offset_x": -24,
+      "offset_y": -15,
+      "projection_x": 0.7792631017852683,
+      "projection_y": 0.5143788239275902
+    },
+    {
+      "index": 88,
+      "family": "conifer",
+      "degrees": 75,
+      "native_size": [
+        48,
+        18
+      ],
+      "offset_x": -24,
+      "offset_y": -16,
+      "projection_x": 0.758518543427733,
+      "projection_y": 0.46874079554101233
+    },
+    {
+      "index": 89,
+      "family": "conifer",
+      "degrees": 85,
+      "native_size": [
+        48,
+        18
+      ],
+      "offset_x": -24,
+      "offset_y": -16,
+      "projection_x": 0.7509513254770637,
+      "projection_y": 0.45209291604953994
+    },
+    {
+      "index": 90,
+      "family": "broadleaf",
+      "degrees": 15,
+      "native_size": [
+        48,
+        30
+      ],
+      "offset_x": -24,
+      "offset_y": -28,
+      "projection_x": 0.9352952387243698,
+      "projection_y": 0.8576495251936136
+    },
+    {
+      "index": 91,
+      "family": "broadleaf",
+      "degrees": 50,
+      "native_size": [
+        48,
+        23
+      ],
+      "offset_x": -24,
+      "offset_y": -21,
+      "projection_x": 0.8084888892202555,
+      "projection_y": 0.578675556284562
+    },
+    {
+      "index": 92,
+      "family": "broadleaf",
+      "degrees": 62,
+      "native_size": [
+        48,
+        23
+      ],
+      "offset_x": -24,
+      "offset_y": -21,
+      "projection_x": 0.7792631017852683,
+      "projection_y": 0.5143788239275902
+    },
+    {
+      "index": 93,
+      "family": "broadleaf",
+      "degrees": 75,
+      "native_size": [
+        48,
+        19
+      ],
+      "offset_x": -24,
+      "offset_y": -17,
+      "projection_x": 0.758518543427733,
+      "projection_y": 0.46874079554101233
+    },
+    {
+      "index": 94,
+      "family": "broadleaf",
+      "degrees": 85,
+      "native_size": [
+        48,
+        19
+      ],
+      "offset_x": -24,
+      "offset_y": -17,
+      "projection_x": 0.7509513254770637,
+      "projection_y": 0.45209291604953994
+    }
+  ]
+}

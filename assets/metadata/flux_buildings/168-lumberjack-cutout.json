@@ -1,0 +1,105 @@
+{
+  "source": "168-lumberjack-source.png",
+  "method": "manual source-coordinate polygon and red/magenta threshold; Lanczos fit with bottom alignment",
+  "polygon": [
+    [
+      268,
+      397
+    ],
+    [
+      397,
+      215
+    ],
+    [
+      411,
+      217
+    ],
+    [
+      549,
+      284
+    ],
+    [
+      590,
+      277
+    ],
+    [
+      681,
+      338
+    ],
+    [
+      752,
+      413
+    ],
+    [
+      721,
+      428
+    ],
+    [
+      738,
+      604
+    ],
+    [
+      545,
+      710
+    ],
+    [
+      514,
+      715
+    ],
+    [
+      432,
+      677
+    ],
+    [
+      408,
+      686
+    ],
+    [
+      334,
+      657
+    ],
+    [
+      334,
+      646
+    ],
+    [
+      357,
+      632
+    ],
+    [
+      300,
+      604
+    ],
+    [
+      309,
+      475
+    ],
+    [
+      304,
+      414
+    ],
+    [
+      277,
+      409
+    ]
+  ],
+  "hd_canvas": [
+    1024,
+    1024
+  ],
+  "cutout_bounds": [
+    266,
+    215,
+    753,
+    718
+  ],
+  "native_size": [
+    32,
+    23
+  ],
+  "native_content_size": [
+    22,
+    23
+  ],
+  "status": "candidate pending visual and in-game review; building placement and overlays need validation"
+}

@@ -1,0 +1,169 @@
+{
+  "status": "unvalidated procedural compositions, not independently generated or integrated",
+  "sources": [
+    "../001-young-wheat-source.png",
+    "../002-ripe-wheat-source.png"
+  ],
+  "method": "manual crop and magenta key, fixed anchored stalk positions, height changes and green-to-gold substitutions",
+  "stubble": "lower part of ripe stalk, not the failed Flux stubble concept",
+  "mapping_source": "Map::Object and Viewport::draw_map_objects_row; indices are object minus ObjectTree0",
+  "caveats": "may clip at canvas top or sides; no soil texture, shadows or in-game validation; growth coherence is approximate",
+  "stages": [
+    {
+      "index": 97,
+      "size": [
+        32,
+        11
+      ],
+      "offset_x": -16,
+      "offset_y": -5,
+      "count": 3,
+      "nominal_height_px": 2.3,
+      "ripe_fraction": 0
+    },
+    {
+      "index": 98,
+      "size": [
+        32,
+        11
+      ],
+      "offset_x": -16,
+      "offset_y": -5,
+      "count": 5,
+      "nominal_height_px": 2.8,
+      "ripe_fraction": 0
+    },
+    {
+      "index": 99,
+      "size": [
+        32,
+        11
+      ],
+      "offset_x": -16,
+      "offset_y": -5,
+      "count": 7,
+      "nominal_height_px": 3.5,
+      "ripe_fraction": 0
+    },
+    {
+      "index": 100,
+      "size": [
+        32,
+        11
+      ],
+      "offset_x": -16,
+      "offset_y": -5,
+      "count": 9,
+      "nominal_height_px": 4.3,
+      "ripe_fraction": 0
+    },
+    {
+      "index": 101,
+      "size": [
+        32,
+        12
+      ],
+      "offset_x": -16,
+      "offset_y": -6,
+      "count": 11,
+      "nominal_height_px": 5.1,
+      "ripe_fraction": 0
+    },
+    {
+      "index": 102,
+      "size": [
+        32,
+        14
+      ],
+      "offset_x": -16,
+      "offset_y": -8,
+      "count": 14,
+      "nominal_height_px": 5.9,
+      "ripe_fraction": 0
+    },
+    {
+      "index": 113,
+      "size": [
+        32,
+        14
+      ],
+      "offset_x": -16,
+      "offset_y": -8,
+      "count": 14,
+      "nominal_height_px": 5.9,
+      "ripe_fraction": 0
+    },
+    {
+      "index": 114,
+      "size": [
+        32,
+        14
+      ],
+      "offset_x": -16,
+      "offset_y": -8,
+      "count": 14,
+      "nominal_height_px": 6.3,
+      "ripe_fraction": 0.2
+    },
+    {
+      "index": 115,
+      "size": [
+        32,
+        14
+      ],
+      "offset_x": -16,
+      "offset_y": -8,
+      "count": 14,
+      "nominal_height_px": 6.6,
+      "ripe_fraction": 0.4
+    },
+    {
+      "index": 116,
+      "size": [
+        32,
+        14
+      ],
+      "offset_x": -16,
+      "offset_y": -8,
+      "count": 14,
+      "nominal_height_px": 6.9,
+      "ripe_fraction": 0.6
+    },
+    {
+      "index": 117,
+      "size": [
+        32,
+        14
+      ],
+      "offset_x": -16,
+      "offset_y": -8,
+      "count": 14,
+      "nominal_height_px": 7.2,
+      "ripe_fraction": 0.8
+    },
+    {
+      "index": 118,
+      "size": [
+        32,
+        14
+      ],
+      "offset_x": -16,
+      "offset_y": -8,
+      "count": 14,
+      "nominal_height_px": 7.5,
+      "ripe_fraction": 1
+    },
+    {
+      "index": 103,
+      "size": [
+        32,
+        11
+      ],
+      "offset_x": -16,
+      "offset_y": -5,
+      "count": 10,
+      "nominal_height_px": 2.2,
+      "ripe_fraction": -1
+    }
+  ]
+}

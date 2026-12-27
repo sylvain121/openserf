@@ -1,0 +1,163 @@
+{
+  "status": "experimental; not validated or integrated",
+  "method": "Flux desert texture, procedural original symbols and frames",
+  "notes": "zoom semantics and visual contrast require in-game review",
+  "candidates": [
+    {
+      "index": 0,
+      "name": "ownership-none",
+      "native_size": [
+        32,
+        16
+      ],
+      "hd_size": [
+        1024,
+        512
+      ]
+    },
+    {
+      "index": 1,
+      "name": "ownership-mixed",
+      "native_size": [
+        32,
+        16
+      ],
+      "hd_size": [
+        1024,
+        512
+      ]
+    },
+    {
+      "index": 2,
+      "name": "ownership-solid",
+      "native_size": [
+        32,
+        16
+      ],
+      "hd_size": [
+        1024,
+        512
+      ]
+    },
+    {
+      "index": 3,
+      "name": "roads-on",
+      "native_size": [
+        32,
+        16
+      ],
+      "hd_size": [
+        1024,
+        512
+      ]
+    },
+    {
+      "index": 4,
+      "name": "roads-off",
+      "native_size": [
+        32,
+        16
+      ],
+      "hd_size": [
+        1024,
+        512
+      ]
+    },
+    {
+      "index": 5,
+      "name": "buildings-on",
+      "native_size": [
+        32,
+        16
+      ],
+      "hd_size": [
+        1024,
+        512
+      ]
+    },
+    {
+      "index": 6,
+      "name": "buildings-off",
+      "native_size": [
+        32,
+        16
+      ],
+      "hd_size": [
+        1024,
+        512
+      ]
+    },
+    {
+      "index": 7,
+      "name": "grid-on",
+      "native_size": [
+        16,
+        16
+      ],
+      "hd_size": [
+        512,
+        512
+      ]
+    },
+    {
+      "index": 8,
+      "name": "grid-off",
+      "native_size": [
+        16,
+        16
+      ],
+      "hd_size": [
+        512,
+        512
+      ]
+    },
+    {
+      "index": 60,
+      "name": "close",
+      "native_size": [
+        16,
+        16
+      ],
+      "hd_size": [
+        512,
+        512
+      ]
+    },
+    {
+      "index": 61,
+      "name": "next-page",
+      "native_size": [
+        16,
+        16
+      ],
+      "hd_size": [
+        512,
+        512
+      ]
+    },
+    {
+      "index": 91,
+      "name": "zoom-at-scale-one",
+      "native_size": [
+        16,
+        16
+      ],
+      "hd_size": [
+        512,
+        512
+      ]
+    },
+    {
+      "index": 92,
+      "name": "zoom-at-scale-two",
+      "native_size": [
+        16,
+        16
+      ],
+      "hd_size": [
+        512,
+        512
+      ]
+    }
+  ]
+}

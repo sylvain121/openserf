@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-09",
+  "request": {
+    "model": "flux1-schnell",
+    "prompt": "An original hand painted game asset: one single floating stone boulder suspended in empty space, seen from above at a three-quarter angle. The entire boulder is surrounded on every side by uninterrupted solid pure magenta #FF00FF. Uneven organic rounded granite shape, gray with slight warm highlights and a few fine cracks; modest readable detail and no sharp black outlines. On all sides its contour meets magenta directly. A solitary object cutout, no surface to rest on, no floor, no ground, no pedestal, no square, no vegetation, no props, no cast shadow, no contact shadow, no border, no text, no other object. Soft warm upper-left light. Hand-painted gouache 2D strategy-game sprite, original artwork, no existing game artwork.",
+    "width": 1024,
+    "height": 1024,
+    "steps": 4,
+    "guidance": 0.0,
+    "seed": 916404,
+    "num_images": 1
+  },
+  "response_model": "flux1-schnell",
+  "response_seed": 916404,
+  "source_file": "isolated-source.png"
+}

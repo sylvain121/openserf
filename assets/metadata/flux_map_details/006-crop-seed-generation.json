@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-09",
+  "request": {
+    "model": "flux1-schnell",
+    "prompt": "One original isolated hand-painted 2D strategy-game map object: a small patch of freshly sown earth with a few tiny green sprouts. Elevated front-left three-quarter view, simple clear readable silhouette, natural colors, gentle upper-left light, restrained gouache details. Entire object centered against uniform pure magenta #FF00FF. No people, scenery, pedestal, ground tile, border, letters, text, extra objects or cast shadow. Original artwork, do not use or imitate existing game artwork.",
+    "width": 1024,
+    "height": 1024,
+    "steps": 4,
+    "guidance": 0.0,
+    "seed": 980006,
+    "num_images": 1
+  },
+  "response_model": "flux1-schnell",
+  "response_seed": 980006,
+  "source_file": "006-crop-seed-source.png",
+  "potential_map_object_indices": [
+    97,
+    113
+  ],
+  "status": "unreviewed concept; not animation frames or game-ready"
+}

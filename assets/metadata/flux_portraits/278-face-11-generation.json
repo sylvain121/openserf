@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-09",
+  "request": {
+    "model": "flux1-schnell",
+    "prompt": "An original medieval strategy-game player portrait: a middle-aged woman with dark hair and a muted ochre hood. Head and shoulders, facing slightly front-left, friendly distinctive face, simple linen clothing, vertical composition with entire head and shoulders visible, no cropped head. Coherent hand-painted 2D storybook gouache illustration, natural muted colors, gentle upper-left light and clear silhouette. Single person on a uniform pure magenta #FF00FF background. No landscape, border, letters, text, emblem or cast shadow. Original design, do not use or imitate existing game artwork.",
+    "width": 768,
+    "height": 1536,
+    "steps": 4,
+    "guidance": 0.0,
+    "seed": 992011,
+    "num_images": 1
+  },
+  "response_model": "flux1-schnell",
+  "response_seed": 992011,
+  "source_file": "278-face-11-source.png",
+  "player_face": 11,
+  "icon_index": 278,
+  "status": "unreviewed portrait concept; not integrated"
+}

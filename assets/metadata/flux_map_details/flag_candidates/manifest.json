@@ -1,0 +1,163 @@
+{
+  "source": "../000-flag-source.png",
+  "method": "manual cloth polygon and RGB red threshold; isolated pole; per-column sine displacement; nearest-neighbor split team mask and image; native pole manually reinforced at x=1 to survive downsampling",
+  "source_crop": [
+    220,
+    70,
+    800,
+    520
+  ],
+  "cloth_polygon": [
+    [
+      262,
+      130
+    ],
+    [
+      351,
+      166
+    ],
+    [
+      426,
+      199
+    ],
+    [
+      456,
+      226
+    ],
+    [
+      478,
+      267
+    ],
+    [
+      524,
+      316
+    ],
+    [
+      561,
+      328
+    ],
+    [
+      624,
+      334
+    ],
+    [
+      686,
+      332
+    ],
+    [
+      710,
+      342
+    ],
+    [
+      735,
+      356
+    ],
+    [
+      765,
+      350
+    ],
+    [
+      746,
+      372
+    ],
+    [
+      712,
+      399
+    ],
+    [
+      681,
+      422
+    ],
+    [
+      645,
+      429
+    ],
+    [
+      606,
+      423
+    ],
+    [
+      568,
+      406
+    ],
+    [
+      535,
+      385
+    ],
+    [
+      509,
+      384
+    ],
+    [
+      464,
+      396
+    ],
+    [
+      432,
+      400
+    ],
+    [
+      386,
+      397
+    ],
+    [
+      363,
+      389
+    ],
+    [
+      263,
+      391
+    ]
+  ],
+  "hd_size": [
+    580,
+    450
+  ],
+  "status": "experimental: recoloring, anchor, wind, antialias and shadow require in-game validation; not integrated",
+  "frames": [
+    {
+      "index": 128,
+      "native_size": [
+        16,
+        19
+      ],
+      "native_image": "128-image.png",
+      "native_mask": "128-mask.png",
+      "hd_image": "128-image-hd.png",
+      "hd_mask": "128-mask-hd.png"
+    },
+    {
+      "index": 129,
+      "native_size": [
+        16,
+        18
+      ],
+      "native_image": "129-image.png",
+      "native_mask": "129-mask.png",
+      "hd_image": "129-image-hd.png",
+      "hd_mask": "129-mask-hd.png"
+    },
+    {
+      "index": 130,
+      "native_size": [
+        16,
+        18
+      ],
+      "native_image": "130-image.png",
+      "native_mask": "130-mask.png",
+      "hd_image": "130-image-hd.png",
+      "hd_mask": "130-mask-hd.png"
+    },
+    {
+      "index": 131,
+      "native_size": [
+        16,
+        18
+      ],
+      "native_image": "131-image.png",
+      "native_mask": "131-mask.png",
+      "hd_image": "131-image-hd.png",
+      "hd_mask": "131-mask-hd.png"
+    }
+  ]
+}

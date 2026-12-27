@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-09",
+  "request": {
+    "model": "flux1-schnell",
+    "prompt": "Original hand-painted 2D medieval strategy-game asset: One pair of simple blacksmith tongs, two long steel arms joined at a pivot, slightly open jaws, isolated, holding nothing, no pot or bucket. Clear simple silhouette, restrained detail, matte gouache shading and warm upper-left light. Entire subject centered against flat uniform pure magenta #FF00FF. No scenery, floor, pedestal, ground, extra object, cast shadow, border, letters or text. Original design, do not use or imitate existing game artwork.",
+    "width": 1024,
+    "height": 1024,
+    "steps": 4,
+    "guidance": 0.0,
+    "seed": 993002,
+    "num_images": 1
+  },
+  "response_model": "flux1-schnell",
+  "response_seed": 993002,
+  "source_file": "002-tongs-source.png",
+  "potential_family": "game_object",
+  "potential_indices": [
+    23
+  ],
+  "status": "unreviewed retry; not integrated"
+}

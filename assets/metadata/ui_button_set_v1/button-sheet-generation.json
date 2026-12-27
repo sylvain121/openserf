@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-10",
+  "request": {
+    "model": "flux1-schnell",
+    "prompt": "A 4 columns by 3 rows grid of twelve equal square medieval strategy game UI buttons, front view. Each cell has the same dark oak border and warm brown wooden background, one bold central pictogram. Top row: red flag, pickaxe and mine entrance, little timber cottage, large timber house. Middle row: stone castle, demolition hammer, winding cobblestone road, folded parchment map. Bottom row: three vertical bar chart columns, wooden cog, broken cobblestone road, magnifying glass over a stone. Hand-painted gouache, consistent warm earthy palette, simple shapes and high contrast, crisp and readable at 32 pixels. Exact equal square grid, no gaps, no text, no numbers, no labels, no extra icons. Original artwork, do not use or imitate existing game artwork.",
+    "width": 1024,
+    "height": 768,
+    "steps": 4,
+    "guidance": 0.0,
+    "seed": 120340,
+    "num_images": 1
+  },
+  "response_model": "flux1-schnell",
+  "response_seed": 120340,
+  "source_file": "button-sheet-source.png",
+  "source_sha256": "0d8c47c58fa3a82cc2578446b328a1e3b53af6cffcb188d18bc44f5f28839817",
+  "status": "unreviewed concept sheet; not integrated"
+}
