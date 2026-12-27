@@ -1,11 +1,19 @@
 <!doctype html>
-<html lang="en-us">
+<html lang="en">
   <head>
     <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-    <title>FreeSerf</title>
+    <meta name="viewport"
+      content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+    <title>OpenSerf</title>
     <style>
-      html, body {
+      :root {
+        --app-width: 100vw;
+        --app-height: 100vh;
+        --app-top: 0px;
+        --app-left: 0px;
+      }
+
+      html {
         margin: 0;
         padding: 0;
         width: 100%;
@@ -14,18 +22,75 @@
         background: #000;
       }
 
+      body {
+        position: fixed;
+        top: var(--app-top);
+        left: var(--app-left);
+        width: var(--app-width);
+        height: var(--app-height);
+        margin: 0;
+        padding: env(safe-area-inset-top) env(safe-area-inset-right)
+                 env(safe-area-inset-bottom) env(safe-area-inset-left);
+        box-sizing: border-box;
+        overflow: hidden;
+        background: #000;
+        overscroll-behavior: none;
+      }
+
       canvas {
         display: block;
-        width: 100vw;
-        height: 100vh;
+        width: 100%;
+        height: 100%;
         background: #000;
         outline: none;
+        touch-action: none;
+        user-select: none;
+        -webkit-user-select: none;
+        -webkit-touch-callout: none;
+        -webkit-tap-highlight-color: transparent;
       }
     </style>
   </head>
   <body>
     <canvas id="canvas" class="emscripten"
       oncontextmenu="event.preventDefault()" tabindex="-1"></canvas>
+    <script>
+      (function() {
+        var root = document.documentElement;
+        var visualViewport = window.visualViewport;
+
+        function updateViewport(notifySDL) {
+          var width = Math.max(1, Math.round(visualViewport ?
+            visualViewport.width : window.innerWidth));
+          var height = Math.max(1, Math.round(visualViewport ?
+            visualViewport.height : window.innerHeight));
+          var top = visualViewport ? Math.round(visualViewport.offsetTop) : 0;
+          var left = visualViewport ? Math.round(visualViewport.offsetLeft) : 0;
+          root.style.setProperty('--app-width', width + 'px');
+          root.style.setProperty('--app-height', height + 'px');
+          root.style.setProperty('--app-top', top + 'px');
+          root.style.setProperty('--app-left', left + 'px');
+          if (notifySDL) {
+            /* SDL/Emscripten only re-reads the canvas CSS size on resize. */
+            window.dispatchEvent(new Event('resize'));
+          }
+        }
+
+        updateViewport(false);
+        if (visualViewport) {
+          visualViewport.addEventListener('resize', function() {
+            updateViewport(true);
+          });
+          window.addEventListener('orientationchange', function() {
+            window.setTimeout(function() { updateViewport(true); }, 200);
+          });
+        } else {
+          window.addEventListener('resize', function() {
+            updateViewport(false);
+          });
+        }
+      })();
+    </script>
     <script>
       var Module = {
         canvas: document.getElementById('canvas'),

@@ -129,11 +129,11 @@ EventLoopSDL::run() {
      wait 150ms then push a ZoomEnd event to trigger the real re-render. */
   SDL_TimerID zoom_debounce_timer = 0;
 
-#if defined(ANDROID) || defined(__ANDROID__)
-  /* On Android we handle SDL_FINGER* events directly instead of
-     relying on SDL2's touch-to-mouse emulation, which produces
-     inconsistent coordinate spaces when SDL_RenderSetLogicalSize
-     is active.  Disable emulated mouse events from touch. */
+#if defined(ANDROID) || defined(__ANDROID__) || defined(__EMSCRIPTEN__)
+  /* Handle SDL_FINGER* events directly on Android and the web instead of
+     relying on SDL2's touch-to-mouse emulation, which produces inconsistent
+     coordinates and does not provide multi-touch pinch/pan gestures.
+     Disable synthetic mouse events generated from touch. */
   SDL_SetHint(SDL_HINT_TOUCH_MOUSE_EVENTS, "0");
 
   /* Touch drag state — separate from mouse drag */
@@ -175,7 +175,7 @@ EventLoopSDL::run() {
     unsigned int current_ticks = SDL_GetTicks();
 
     switch (event.type) {
-#if defined(ANDROID) || defined(__ANDROID__)
+#if defined(ANDROID) || defined(__ANDROID__) || defined(__EMSCRIPTEN__)
       case SDL_FINGERDOWN: {
         fingers_down++;
         /* Track up to 2 finger positions by their SDL fingerId */
@@ -307,7 +307,7 @@ EventLoopSDL::run() {
         touch_last_y = event.tfinger.y;
         break;
       }
-#endif  /* ANDROID */
+#endif  /* ANDROID || EMSCRIPTEN */
       case SDL_MOUSEBUTTONUP:
         if (drag_button == event.button.button) {
           drag_button = 0;
@@ -460,7 +460,8 @@ EventLoopSDL::run() {
         notify_key_pressed('c', 1);
         break;
       case SDL_WINDOWEVENT:
-        if (SDL_WINDOWEVENT_SIZE_CHANGED == event.window.event) {
+        if (SDL_WINDOWEVENT_SIZE_CHANGED == event.window.event ||
+            SDL_WINDOWEVENT_RESIZED == event.window.event) {
 #if defined(ANDROID) || defined(__ANDROID__)
           /* On Android, ignore physical resize events - we use a fixed
              logical resolution set in VideoSDL constructor. Only update
@@ -469,9 +470,13 @@ EventLoopSDL::run() {
 #else
           unsigned int width = event.window.data1;
           unsigned int height = event.window.data2;
-          gfx.set_resolution(width, height, gfx.is_fullscreen());
+          if (width > 0 && height > 0 &&
+              (width != logical_w || height != logical_h)) {
+            gfx.set_resolution(width, height, gfx.is_fullscreen());
+            gfx.get_resolution(&logical_w, &logical_h);
+            notify_resize(width, height);
+          }
           gfx.get_screen_factor(&screen_factor_x, &screen_factor_y);
-          notify_resize(width, height);
 #endif
         }
         break;
