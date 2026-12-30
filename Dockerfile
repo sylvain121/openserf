@@ -51,13 +51,13 @@ RUN apt-get update \
  && rm -rf /var/lib/apt/lists/* \
  && rm -f /etc/nginx/sites-enabled/default
 
-COPY --from=wasm-builder /src/build-wasm/src/FreeSerfHD.* /usr/share/nginx/html/
+COPY --from=wasm-builder /src/build-wasm/src/index.* /usr/share/nginx/html/
 COPY --from=server-builder /src/build-server/src/freeserf-server /usr/local/bin/freeserf-server
 COPY docker/nginx.conf /etc/nginx/conf.d/freeserf.conf
 COPY docker/entrypoint.sh /usr/local/bin/docker-entrypoint.sh
 RUN chmod +x /usr/local/bin/docker-entrypoint.sh
 
-# 8095: web client (FreeSerfHD.html), 4000: WebSocket signaling/lobby server.
+# 8095: web client (index.html), 4000: WebSocket signaling/lobby server.
 EXPOSE 8095 4000
 
 # Optional ICE configuration passed through to freeserf-server:

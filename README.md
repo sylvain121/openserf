@@ -91,7 +91,7 @@ docker build -t openserf-web .
 docker run -d --name openserf -p 8095:8095 -p 4000:4000 openserf-web
 ```
 
-Then open `http://<host>:8095/FreeSerfHD.html`. The lobby Server field defaults
+Then open `http://<host>:8095/` (or `/index.html`). The lobby Server field defaults
 to `<page-host>:4000`, which is the exposed signaling port.
 
 Optional environment variables passed to the signaling server:
